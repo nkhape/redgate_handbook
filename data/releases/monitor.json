@@ -1,18 +1,26 @@
 {
   "en": {
-    "fetched_at": "2026-10-25",
-    "summary": "Redgate Monitor has delivered significant productivity and AI-powered capabilities over the past three months. <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">Query analysis and alert analysis are now powered by Redgate Assistant</a>, helping teams understand issues faster, while <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">annotations on activity graphs</a> let you mark deployment and configuration changes for better context. The platform expanded cloud support with <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">AWS EC2 recommendations in cloud migration planning</a>, PostgreSQL monitoring on Windows, and <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">improved disk usage visibility across Linux machines</a>. New alert types address security and reliability: <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">repeated login failure detection</a>, <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">PostgreSQL table bloat warnings</a>, and <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">IO stalls monitoring</a>. Data export capabilities improved with <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">top queries now exportable to Excel</a> and blocking process grids exportable to CSV.",
+    "fetched_at": "2026-11-01",
+    "summary": "Recent releases bring powerful AI-driven insights and enhanced monitoring capabilities to your database estate. <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">Query and alert analysis powered by Redgate Assistant</a> helps teams understand performance issues faster, while <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">support for Microsoft Entra ID monitoring</a> and <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">PostgreSQL on Windows</a> expand platform coverage. The <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">new cloud migration planning feature</a> helps you evaluate moving SQL Server workloads to AWS RDS, while improved <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">alert settings management with cross-server copying</a> streamlines administration across your infrastructure.",
     "items": [
+      {
+        "version": "14.38.0",
+        "date": "October 28, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Copy alert settings across multiple monitored servers at once from a central configuration page",
+          "Monitor Microsoft Entra ID environments to track identity and access management"
+        ]
+      },
       {
         "version": "14.37.0",
         "date": "October 21, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Query and alert analysis now powered by AI to help understand issues faster",
-          "Cloud migration planning now recommends AWS EC2 instances in addition to RDS, with automatic pricing lookup",
-          "Disk usage monitoring expanded to show all Linux machines, not just SQL Server hosts",
-          "Top queries can now be exported to Excel for reporting and analysis",
-          "Annotations can be added to activity graphs to mark deployments and configuration changes"
+          "Query analysis and alert analysis now powered by Redgate Assistant to help understand performance issues faster",
+          "Cloud migration planning recommends AWS EC2 and RDS options based on your workload metrics",
+          "Monitor all Linux disks, not just those running SQL Server, for complete infrastructure visibility",
+          "Export SQL Server top queries directly to Excel for analysis and reporting"
         ]
       },
       {
@@ -20,9 +28,9 @@
         "date": "October 14, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Connect AI assistants like Claude Code or GitHub Copilot to Monitor via MCP server for read-only data access",
-          "Blocking process grids can now be exported to CSV for reporting",
-          "Activity graph now has filters to show or hide alert and annotation markers"
+          "Connect AI assistants like Claude Code to Monitor via MCP server for read-only data access and natural language queries",
+          "Add annotations directly on Server Overview activity graphs to mark deployments and configuration changes",
+          "Export blocking processes to CSV for external analysis"
         ]
       },
       {
@@ -30,9 +38,9 @@
         "date": "October 7, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "PostgreSQL monitoring on Windows is now supported",
-          "Configuration compliance templates can now target specific SQL Server versions and platforms",
-          "CIS SQL Server compliance templates for 2025, 2022, and 2019 are now certified by CIS"
+          "Monitor PostgreSQL instances running on Windows",
+          "New compliance templates for SQL Server 2025, 2022, and 2019 certified by Center for Internet Security",
+          "Database-level configuration compliance template for SQL Server 2022"
         ]
       },
       {
@@ -40,10 +48,9 @@
         "date": "September 30, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Base Monitor can now run as a specific Windows user or group Managed Service Account, independent of repository connection type",
-          "Native High Availability support added for Base Monitors using TimescaleDB repositories",
-          "Linux Base Monitors can now authenticate to Azure SQL using Managed Identity",
-          "Connection properties for Google Cloud SQL Server now support encryption and certificate options"
+          "Choose which Windows user account runs the Base Monitor service independently from database credentials",
+          "Native High Availability now available for Base Monitors using TimescaleDB repositories",
+          "Linux Base Monitors can now authenticate to Azure SQL using managed identities"
         ]
       },
       {
@@ -51,9 +58,27 @@
         "date": "September 23, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Cloud migration planning tool added to help move SQL Server instances to AWS RDS",
-          "Blocking processes can now be viewed as a grid in addition to graphical view",
-          "Query waits trend data now available on SQL Server overview page"
+          "Cloud migration planning tool to evaluate moving SQL Server to AWS RDS with cost analysis"
+        ]
+      },
+      {
+        "version": "14.32.0",
+        "date": "September 10, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Redgate Assistant preview available on SQL Server Server Overview pages for AI-powered insights",
+          "New Aurora PostgreSQL cluster view showing metrics across all instances and cluster events",
+          "Query waits trend preview provides insights into what queries are waiting on"
+        ]
+      },
+      {
+        "version": "14.31.0",
+        "date": "September 3, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "PostgreSQL Aurora reader instances can now be automatically monitored alongside writer instances",
+          "MongoDB connections now support TLS encryption with options for self-signed certificates",
+          "New Aurora DB instance view in PostgreSQL clusters to graph CloudWatch metrics across instances"
         ]
       },
       {
@@ -61,11 +86,19 @@
         "date": "August 26, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Improved Reports experience is now the default, with enhanced tiles and modern interface",
-          "New alert for repeated login failures on SQL Server with audit logging enabled",
-          "New alert for table bloat on PostgreSQL databases",
-          "Configuration tab added to PostgreSQL overview showing key settings and recommendations",
-          "New Security user role provides read-only access to Security pages without full admin access"
+          "Improved Reports experience is now the default with enhanced tiles and modern interface",
+          "New alert type for repeated SQL Server login failures",
+          "New alert type for PostgreSQL table bloat when dead tuples exceed threshold",
+          "PostgreSQL configuration tab shows instance settings with recommendations for important parameters",
+          "New Security user role for read-only access to security pages without full administrator rights"
+        ]
+      },
+      {
+        "version": "14.29.0",
+        "date": "August 11, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "PowerShell connection encryption parameter now supports Optional, Mandatory, and Strict modes"
         ]
       },
       {
@@ -73,10 +106,10 @@
         "date": "August 5, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Redgate Monitor can now run in Docker containers",
-          "Redgate Assistant preview available for AI-powered analysis on Server overview",
-          "MCP server preview enables third-party AI tools to query Monitor data",
-          "Alert notifications now include the triggering value and threshold for context"
+          "Redgate Monitor now runs in Docker containers for modern deployment options",
+          "Redgate Assistant preview provides AI-powered analysis of queries and alerts",
+          "MCP server preview allows third-party AI assistants to access Monitor data",
+          "Alert notifications now show the value that triggered the alert and the threshold crossed"
         ]
       },
       {
@@ -84,9 +117,8 @@
         "date": "July 29, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "New Reports experience available with modern interface and improved layout",
-          "New IO stalls alert for SQL Server and MySQL when storage wait times exceed threshold",
-          "Power BI Report Server status alert added for SQL Server 2025 environments"
+          "New alert type for IO stalls on SQL Server and MySQL when IO operations exceed latency thresholds",
+          "New Reports experience with modern interface and improved layout is now available"
         ]
       },
       {
@@ -94,9 +126,18 @@
         "date": "July 22, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Aurora PostgreSQL cluster monitoring redesigned with detailed instance metrics and cluster events",
-          "Auto-monitoring of Aurora clusters now includes writer instances in addition to reader instances",
-          "Individual query execution monitoring now available for Azure SQL Database and Azure SQL Managed Instance"
+          "Aurora PostgreSQL cluster monitoring redesigned to show detailed metrics per instance plus cluster events",
+          "Individual query execution monitoring now available for Azure SQL Database and Managed Instance"
+        ]
+      },
+      {
+        "version": "14.25.0",
+        "date": "July 16, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "SQL Audit feature is now out of preview for production use",
+          "Virtual Machines page shows per-disk details including space used, capacity, and IOPS metrics",
+          "Virtual Machines page is now out of preview"
         ]
       },
       {
@@ -104,8 +145,8 @@
         "date": "July 10, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Google Cloud SQL monitoring now available for PostgreSQL instances",
-          "New alert for database permission changes on SQL Server instances with SQL Audit enabled"
+          "Google Cloud SQL monitoring available for PostgreSQL instances",
+          "Virtual Machines page shows SQL Server instances running on each machine with version and edition"
         ]
       },
       {
@@ -113,33 +154,188 @@
         "date": "July 1, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Google Cloud SQL monitoring now available for SQL Server instances"
+          "Google Cloud SQL monitoring available for SQL Server instances",
+          "Preview of new Cluster and Availability Group overview pages with improved interface"
         ]
       },
       {
-        "version": "14.22.0",
-        "date": "June 25, 2026",
+        "version": "14.21.0",
+        "date": "June 16, 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Built-in REST API documentation redesigned with faster interface and full search capability"
+          "REST API documentation redesigned for faster browsing, full searchability, and easier testing"
+        ]
+      },
+      {
+        "version": "14.20.0",
+        "date": "June 10, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "SQL Agent job monitoring now available for Contained Availability Groups",
+          "Access tokens now show which servers they have access to in the UI"
+        ]
+      },
+      {
+        "version": "14.19.0",
+        "date": "June 3, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Native ServiceNow and Microsoft Teams notifications now out of preview",
+          "Individual query execution monitoring available for Azure SQL Database and Managed Instance",
+          "PostgreSQL query plans now distinguish plans using different indexes for better index change tracking"
+        ]
+      },
+      {
+        "version": "14.18.0",
+        "date": "May 28, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Linux CPU utilization metrics now exclude IO wait time for more accurate reporting",
+          "New alert type for server role membership changes to track privilege modifications",
+          "Query Executions tab shows spills column tracking pages spilled to tempdb",
+          "Added effective costs to Virtual Machines page alongside billed costs"
+        ]
+      },
+      {
+        "version": "14.16.0",
+        "date": "April 23, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Monitor PostgreSQL Aurora reader instances automatically via cluster configuration",
+          "New Enterprise alert category to group Enterprise-only alerts"
+        ]
+      },
+      {
+        "version": "14.15.0",
+        "date": "April 16, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Exclude databases by name from various alert types for more precise alerting",
+          "View cost details of Azure virtual machines on the Virtual Machines page",
+          "AI Alert analysis now available for Long-running query, Deadlock, and Blocking process alerts"
+        ]
+      },
+      {
+        "version": "14.14.0",
+        "date": "April 9, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "View subscription details of Azure virtual machines on the Virtual Machines page",
+          "New alert type for SQL Audit file rollovers to detect missed audit events",
+          "Custom metrics can now be configured on Oracle instances",
+          "Query compare functionality now available for PostgreSQL Top queries"
+        ]
+      },
+      {
+        "version": "14.13.0",
+        "date": "March 26, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Query Executions tab now available on SQL Server instance overviews showing individual query performance",
+          "Disk read and write latency metrics added for Amazon RDS hosts"
+        ]
+      },
+      {
+        "version": "14.12.0",
+        "date": "March 19, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "New Analysis graph experience is now the default with improved performance and modern design",
+          "Current activity pages modernized for SQL Server and PostgreSQL instances"
+        ]
+      },
+      {
+        "version": "14.11.0",
+        "date": "March 11, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "PostgreSQL index sampling now enabled by default for better performance recommendations",
+          "Custom metrics can now be run on Oracle instances",
+          "Query compare functionality available for PostgreSQL Top queries",
+          "Configuration page modernized with collapsible sections to better support larger estates"
+        ]
+      },
+      {
+        "version": "14.10.0",
+        "date": "March 4, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Top waits data now available for PostgreSQL on server and database overview pages",
+          "Custom metrics can now return multiple columns and rows displayed as tables in alerts",
+          "PostgreSQL tracked queries now available from database overview page"
+        ]
+      },
+      {
+        "version": "14.9.0",
+        "date": "February 18, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Backup priority column added to SQL Server Availability Group page for replica configuration visibility"
+        ]
+      },
+      {
+        "version": "14.8.0",
+        "date": "January 29, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Current activity pages with AI capability added for Oracle and MySQL instances"
+        ]
+      },
+      {
+        "version": "14.6.0",
+        "date": "January 7, 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "SQL Audit tab available in Security Permissions page to track permission changes and audit events",
+          "Support for virtual machines running PostgreSQL on the Virtual Machines page",
+          "Add ability to add SQL Server instances on previously added Linux machines"
+        ]
+      },
+      {
+        "version": "14.4.0",
+        "date": "December 1, 2025",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Certificate authentication support for Linux PostgreSQL servers in preview",
+          "Support for PostgreSQL 18",
+          "Custom text can be added to alert email notifications",
+          "Monitor MySQL instances on AWS Aurora",
+          "Permissions monitoring available for Azure Managed Instances"
+        ]
+      },
+      {
+        "version": "14.5.0",
+        "date": "December 11, 2025",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "AI-powered query analysis now supports Oracle and MySQL in addition to SQL Server and PostgreSQL",
+          "Tags can now be applied to SQL Server and PostgreSQL databases for better organization"
         ]
       }
     ]
   },
   "de": {
-    "fetched_at": "2026-10-25",
-    "summary": "Redgate Monitor hat in den letzten drei Monaten erhebliche Produktivitäts- und KI-gestützte Funktionen bereitgestellt. <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">Abfrageanalyse und Warnungsanalyse werden jetzt von Redgate Assistant unterstützt</a>, was Teams hilft, Probleme schneller zu verstehen, während <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">Anmerkungen in Aktivitätsgrafiken</a> es Ihnen ermöglichen, Bereitstellungs- und Konfigurationsänderungen zu markieren und besseren Kontext zu bieten. Die Plattform hat die Cloud-Unterstützung erweitert mit <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">AWS EC2-Empfehlungen in der Cloud-Migrationsplanung</a>, PostgreSQL-Überwachung unter Windows und <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">verbesserter Sichtbarkeit der Festplattennutzung auf Linux-Computern</a>. Neue Warnungstypen adressieren Sicherheit und Zuverlässigkeit: <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">Erkennung wiederholter Anmeldefehler</a>, <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">PostgreSQL-Tabellenverschleiß-Warnungen</a> und <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">IO-Stalls-Überwachung</a>. Datenexportfunktionen wurden verbessert mit <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">Top-Abfragen, die nun in Excel exportierbar sind</a> und Sperr-Prozess-Gitter, die in CSV exportierbar sind.",
+    "fetched_at": "2026-11-01",
+    "summary": "Aktuelle Releases bieten leistungsstarke KI-gestützte Erkenntnisse und verbesserte Überwachungsfunktionen für Ihre Datenbankumgebung. <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">Abfrage- und Warnungsanalyse mit Redgate Assistant</a> hilft Teams, Leistungsprobleme schneller zu verstehen, während <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">Unterstützung für die Überwachung von Microsoft Entra ID</a> und <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">PostgreSQL unter Windows</a> die Plattformabdeckung erweitern. Die <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">neue Funktion zur Cloud-Migrationsvorbereitung</a> hilft Ihnen, die Verlagerung von SQL Server-Workloads zu AWS RDS zu evaluieren, während verbesserte <a href=\"https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html\">Verwaltung der Warnungseinstellungen mit serverübergreifendem Kopieren</a> die Verwaltung Ihrer Infrastruktur vereinfacht.",
     "items": [
+      {
+        "version": "14.38.0",
+        "date": "28. Oktober 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Kopieren Sie Warnungseinstellungen gleichzeitig auf mehreren überwachten Servern von einer zentralen Konfigurationsseite",
+          "Überwachen Sie Microsoft Entra ID-Umgebungen, um Identitäts- und Zugriffsverwaltung zu verfolgen"
+        ]
+      },
       {
         "version": "14.37.0",
         "date": "21. Oktober 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Abfrage- und Warnungsanalyse werden jetzt von KI unterstützt, um Probleme schneller zu verstehen",
-          "Cloud-Migrationsplanung empfiehlt jetzt zusätzlich zu RDS auch AWS EC2-Instanzen mit automatischer Preissuche",
-          "Festplattennutzungsüberwachung erweitert, um alle Linux-Computer anzuzeigen, nicht nur SQL Server-Hosts",
-          "Top-Abfragen können jetzt für Reporting und Analyse in Excel exportiert werden",
-          "Anmerkungen können zu Aktivitätsgrafiken hinzugefügt werden, um Bereitstellungen und Konfigurationsänderungen zu markieren"
+          "Abfrage- und Warnungsanalyse werden jetzt durch Redgate Assistant ermöglicht, um Leistungsprobleme schneller zu verstehen",
+          "Cloud-Migrationsvorbereitung empfiehlt AWS EC2- und RDS-Optionen basierend auf Ihren Workload-Metriken",
+          "Überwachen Sie alle Linux-Festplatten, nicht nur diejenigen, auf denen SQL Server ausgeführt wird, für vollständige Infrastruktursichtbarkeit",
+          "Exportieren Sie die Top-Abfragen von SQL Server direkt nach Excel für Analyse und Berichterstattung"
         ]
       },
       {
@@ -147,9 +343,9 @@
         "date": "14. Oktober 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "KI-Assistenten wie Claude Code oder GitHub Copilot können über MCP-Server mit Monitor verbunden werden für schreibgeschützten Datenzugriff",
-          "Sperr-Prozess-Gitter können jetzt für Reporting in CSV exportiert werden",
-          "Aktivitätsgrafik hat jetzt Filter, um Warnungs- und Anmerkungsmarkierungen anzuzeigen oder auszublenden"
+          "Verbinden Sie KI-Assistenten wie Claude Code über MCP-Server mit Monitor für schreibgeschützten Datenzugriff und Abfragen in natürlicher Sprache",
+          "Fügen Sie Anmerkungen direkt auf Aktivitätsgraphen der Serverübersicht hinzu, um Bereitstellungen und Konfigurationsänderungen zu markieren",
+          "Exportieren Sie blockierende Prozesse als CSV für externe Analyse"
         ]
       },
       {
@@ -157,9 +353,9 @@
         "date": "7. Oktober 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "PostgreSQL-Überwachung unter Windows wird jetzt unterstützt",
-          "Konfigurationskonformitäts-Vorlagen können jetzt auf bestimmte SQL Server-Versionen und Plattformen abzielen",
-          "CIS SQL Server-Konformitäts-Vorlagen für 2025, 2022 und 2019 sind jetzt von CIS zertifiziert"
+          "Überwachen Sie PostgreSQL-Instanzen, die unter Windows ausgeführt werden",
+          "Neue Compliance-Vorlagen für SQL Server 2025, 2022 und 2019, zertifiziert durch das Center for Internet Security",
+          "Datenbankebenen-Konfiguration-Compliance-Vorlage für SQL Server 2022"
         ]
       },
       {
@@ -167,10 +363,9 @@
         "date": "30. September 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Base Monitor kann jetzt als spezifischer Windows-Benutzer oder gruppenverwaltetes Service-Konto ausgeführt werden, unabhängig vom Repository-Verbindungstyp",
-          "Native High Availability-Unterstützung für Base Monitors mit TimescaleDB-Repositorys hinzugefügt",
-          "Linux Base Monitors können sich jetzt bei Azure SQL mit verwalteter Identität authentifizieren",
-          "Verbindungseigenschaften für Google Cloud SQL Server unterstützen jetzt Verschlüsselung und Zertifikatsoptionen"
+          "Wählen Sie unabhängig von Datenbankzugangsdaten, welches Windows-Benutzerkonto den Base Monitor-Dienst ausführt",
+          "Native Hochverfügbarkeit ist jetzt für Base Monitors mit TimescaleDB-Repositories verfügbar",
+          "Linux Base Monitors können sich jetzt bei Azure SQL mit verwalteten Identitäten authentifizieren"
         ]
       },
       {
@@ -178,9 +373,27 @@
         "date": "23. September 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Cloud-Migrationsplanungstool zur Unterstützung der Verlagerung von SQL Server-Instanzen zu AWS RDS hinzugefügt",
-          "Sperr-Prozesse können jetzt zusätzlich zur grafischen Ansicht als Gitter angezeigt werden",
-          "Abfragewarte-Trenddaten jetzt auf der SQL Server-Übersichtsseite verfügbar"
+          "Cloud-Migrationsvorbereitung zum Evaluieren der Verlagerung von SQL Server zu AWS RDS mit Kostenanalyse"
+        ]
+      },
+      {
+        "version": "14.32.0",
+        "date": "10. September 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Redgate Assistant-Vorschau auf SQL Server-Serverübersichtsseiten für KI-gestützte Erkenntnisse",
+          "Neue Aurora PostgreSQL-Clustersicht mit Metriken über alle Instanzen und Clusterereignisse",
+          "Vorschau der Query-Waits-Trend mit Erkenntnissen, worauf Abfragen warten"
+        ]
+      },
+      {
+        "version": "14.31.0",
+        "date": "3. September 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "PostgreSQL Aurora Reader-Instanzen können nun automatisch zusammen mit Writer-Instanzen überwacht werden",
+          "MongoDB-Verbindungen unterstützen jetzt TLS-Verschlüsselung mit Optionen für selbstsignierte Zertifikate",
+          "Neue Aurora DB-Instanzansicht in PostgreSQL-Clustern zum Grafieren von CloudWatch-Metriken über Instanzen"
         ]
       },
       {
@@ -188,11 +401,19 @@
         "date": "26. August 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Verbesserte Reports-Oberfläche ist jetzt die Standardeinstellung mit erweiterten Kacheln und moderner Benutzeroberfläche",
-          "Neue Warnung für wiederholte Anmeldefehler auf SQL Server mit aktivierter Audit-Protokollierung",
-          "Neue Warnung für Tabellenverschleiß in PostgreSQL-Datenbanken",
-          "Registerkarte Konfiguration hinzugefügt zur PostgreSQL-Übersicht mit Schlüsseleinstellungen und Empfehlungen",
-          "Neue Security-Benutzerrolle bietet schreibgeschützten Zugriff auf Security-Seiten ohne vollständigen Admin-Zugriff"
+          "Verbesserte Reportserlebnis ist jetzt die Standardoption mit erweiterten Kacheln und moderner Benutzeroberfläche",
+          "Neuer Warntyp für wiederholte SQL Server-Anmeldungsfehler",
+          "Neuer Warntyp für PostgreSQL-Tabellenbloating bei Überschreitung des Schwellenwerts für tote Tupel",
+          "Die Registerkarte PostgreSQL-Konfiguration zeigt Instanzeinstellungen mit Empfehlungen für wichtige Parameter an",
+          "Neue Sicherheitsbenutzerrolle für schreibgeschützten Zugriff auf Sicherheitsseiten ohne vollständige Administratorrechte"
+        ]
+      },
+      {
+        "version": "14.29.0",
+        "date": "11. August 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "PowerShell-Verschlüsselungsparameter für Verbindungen unterstützt jetzt die Modi Optional, Mandatory und Strict"
         ]
       },
       {
@@ -200,10 +421,10 @@
         "date": "5. August 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Redgate Monitor kann jetzt in Docker-Containern ausgeführt werden",
-          "Redgate Assistant-Vorschau verfügbar für KI-gestützte Analyse auf Server-Übersicht",
-          "MCP-Server-Vorschau ermöglicht Drittanbieter-KI-Tools die Abfrage von Monitor-Daten",
-          "Warnmeldungen enthalten jetzt den auslösenden Wert und die Schwelle für Kontext"
+          "Redgate Monitor läuft jetzt in Docker-Containern für moderne Bereitstellungsoptionen",
+          "Redgate Assistant-Vorschau bietet KI-gestützte Analyse von Abfragen und Warnungen",
+          "MCP-Server-Vorschau ermöglicht KI-Assistenten von Drittanbietern, auf Monitor-Daten zuzugreifen",
+          "Warnbenachrichtigungen zeigen jetzt den Wert an, der die Warnung ausgelöst hat, und den überschrittenen Schwellenwert"
         ]
       },
       {
@@ -211,9 +432,8 @@
         "date": "29. Juli 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Neue Reports-Oberfläche verfügbar mit moderner Benutzeroberfläche und verbessertem Layout",
-          "Neue IO-Stalls-Warnung für SQL Server und MySQL, wenn Speicherwarte-Zeiten Schwelle überschreiten",
-          "Power BI Report Server-Statuswarnung für SQL Server 2025-Umgebungen hinzugefügt"
+          "Neuer Warntyp für IO-Stalls auf SQL Server und MySQL, wenn IO-Operationen Latenz-Schwellenwerte überschreiten",
+          "Neues Reportserlebnis mit moderner Benutzeroberfläche und verbessertem Layout ist jetzt verfügbar"
         ]
       },
       {
@@ -221,9 +441,18 @@
         "date": "22. Juli 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Aurora PostgreSQL-Cluster-Überwachung mit detaillierten Instanzkennzahlen und Cluster-Events neu gestaltet",
-          "Auto-Überwachung von Aurora-Clustern enthält jetzt Writer-Instanzen zusätzlich zu Reader-Instanzen",
-          "Individuelle Abfrageausführungsüberwachung jetzt verfügbar für Azure SQL Database und Azure SQL Managed Instance"
+          "Aurora PostgreSQL-Clusterüberwachung neu gestaltet, um detaillierte Metriken pro Instanz plus Clusterereignisse anzuzeigen",
+          "Überwachung einzelner Abfrageausführung ist jetzt für Azure SQL Database und Managed Instance verfügbar"
+        ]
+      },
+      {
+        "version": "14.25.0",
+        "date": "16. Juli 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "SQL Audit-Funktion ist jetzt aus der Vorschau für Produktionsnutzung verfügbar",
+          "Virtual Machines-Seite zeigt pro-Festplatten-Details einschließlich verwendetem Speicherplatz, Kapazität und IOPS-Metriken",
+          "Virtual Machines-Seite ist jetzt aus der Vorschau"
         ]
       },
       {
@@ -231,8 +460,8 @@
         "date": "10. Juli 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Google Cloud SQL-Überwachung jetzt verfügbar für PostgreSQL-Instanzen",
-          "Neue Warnung für Datenbankberechtigungsänderungen auf SQL Server-Instanzen mit aktiviertem SQL Audit"
+          "Google Cloud SQL-Überwachung für PostgreSQL-Instanzen verfügbar",
+          "Virtual Machines-Seite zeigt auf jedem Gerät ausgeführte SQL Server-Instanzen mit Version und Edition"
         ]
       },
       {
@@ -240,15 +469,162 @@
         "date": "1. Juli 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Google Cloud SQL-Überwachung jetzt verfügbar für SQL Server-Instanzen"
+          "Google Cloud SQL-Überwachung für SQL Server-Instanzen verfügbar",
+          "Vorschau neuer Cluster- und Verfügbarkeitsgruppenübersichtsseiten mit verbesserter Benutzeroberfläche"
         ]
       },
       {
-        "version": "14.22.0",
-        "date": "25. Juni 2026",
+        "version": "14.21.0",
+        "date": "16. Juni 2026",
         "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
         "highlights": [
-          "Integrierte REST-API-Dokumentation mit schnellerer Benutzeroberfläche und vollständiger Suchfunktion neu gestaltet"
+          "REST API-Dokumentation neu gestaltet für schnelleres Durchsuchen, vollständige Suchbarkeit und einfacheres Testen"
+        ]
+      },
+      {
+        "version": "14.20.0",
+        "date": "10. Juni 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "SQL Agent-Jobüberwachung ist jetzt für Contained Availability Groups verfügbar",
+          "Zugriffstoken zeigen jetzt in der Benutzeroberfläche an, auf welche Server sie Zugriff haben"
+        ]
+      },
+      {
+        "version": "14.19.0",
+        "date": "3. Juni 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Native ServiceNow- und Microsoft Teams-Benachrichtigungen sind jetzt nicht mehr in der Vorschau",
+          "Überwachung einzelner Abfrageausführung für Azure SQL Database und Managed Instance verfügbar",
+          "PostgreSQL-Abfragepläne unterscheiden jetzt Pläne mit verschiedenen Indizes für besseres Tracking von Indexänderungen"
+        ]
+      },
+      {
+        "version": "14.18.0",
+        "date": "28. Mai 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Linux CPU-Auslastungsmetriken schließen jetzt IO-Wartezeit aus für genauere Berichterstattung",
+          "Neuer Warntyp für Änderungen der Serverrollenmitgliedschaft zum Verfolgen von Berechtigungsänderungen",
+          "Registerkarte Query Executions zeigt Spalte Spills, die Seiten verfolgt, die zu tempdb verschüttet sind",
+          "Effektive Kosten neben Abrechnungskosten auf Virtual Machines-Seite hinzugefügt"
+        ]
+      },
+      {
+        "version": "14.16.0",
+        "date": "23. April 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Überwachen Sie PostgreSQL Aurora Reader-Instanzen automatisch über Clusterkonfiguration",
+          "Neue Enterprise-Warnungskategorie zum Gruppieren von reinen Enterprise-Warnungen"
+        ]
+      },
+      {
+        "version": "14.15.0",
+        "date": "16. April 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Schließen Sie Datenbanken namentlich aus verschiedenen Warntypen aus für präzisere Warnungen",
+          "Zeigen Sie Kostendetails von virtuellen Azure-Computern auf der Virtual Machines-Seite an",
+          "KI-Warnungsanalyse ist jetzt für Warnungen vom Typ Long-running query, Deadlock und Blocking process verfügbar"
+        ]
+      },
+      {
+        "version": "14.14.0",
+        "date": "9. April 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Zeigen Sie Abonnementdetails von virtuellen Azure-Computern auf der Virtual Machines-Seite an",
+          "Neuer Warntyp für SQL Audit-Dateiübergaben zur Erkennung verpasster Audit-Ereignisse",
+          "Benutzerdefinierte Metriken können jetzt auf Oracle-Instanzen konfiguriert werden",
+          "Abfragevergleichsfunktion ist jetzt für PostgreSQL Top-Abfragen verfügbar"
+        ]
+      },
+      {
+        "version": "14.13.0",
+        "date": "26. März 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Registerkarte Query Executions ist jetzt auf SQL Server-Instanzübersichten verfügbar, die individuelle Abfrageleistung zeigen",
+          "Festplattenles- und Schreiblatenz-Metriken für Amazon RDS-Hosts hinzugefügt"
+        ]
+      },
+      {
+        "version": "14.12.0",
+        "date": "19. März 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Neues Analysis-Graphen-Erlebnis ist jetzt die Standardoption mit verbesserter Leistung und modernem Design",
+          "Current Activity-Seiten für SQL Server- und PostgreSQL-Instanzen modernisiert"
+        ]
+      },
+      {
+        "version": "14.11.0",
+        "date": "11. März 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "PostgreSQL-Index-Sampling ist jetzt standardmäßig aktiviert für bessere Leistungsempfehlungen",
+          "Benutzerdefinierte Metriken können jetzt auf Oracle-Instanzen ausgeführt werden",
+          "Abfragevergleichsfunktion für PostgreSQL Top-Abfragen verfügbar",
+          "Konfigurationsseite mit zusammenklappbaren Abschnitten modernisiert, um größere Umgebungen besser zu unterstützen"
+        ]
+      },
+      {
+        "version": "14.10.0",
+        "date": "4. März 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Top-Waits-Daten sind jetzt für PostgreSQL auf Server- und Datenbankübersichtsseiten verfügbar",
+          "Benutzerdefinierte Metriken können jetzt mehrere Spalten und Reihen zurückgeben, die als Tabellen in Warnungen angezeigt werden",
+          "PostgreSQL-Abfragen, die von der Datenbankübersichtsseite nachverfolgt werden, sind jetzt verfügbar"
+        ]
+      },
+      {
+        "version": "14.9.0",
+        "date": "18. Februar 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Sicherungspriorität-Spalte zur SQL Server Availability Group-Seite hinzugefügt für Sichtbarkeit der Replica-Konfiguration"
+        ]
+      },
+      {
+        "version": "14.8.0",
+        "date": "29. Januar 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Current Activity-Seiten mit KI-Funktion für Oracle- und MySQL-Instanzen hinzugefügt"
+        ]
+      },
+      {
+        "version": "14.6.0",
+        "date": "7. Januar 2026",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "SQL Audit-Registerkarte auf der Seite Security Permissions zum Verfolgen von Berechtigungsänderungen und Audit-Ereignissen verfügbar",
+          "Unterstützung für virtuelle Maschinen, die PostgreSQL auf der Virtual Machines-Seite ausführen",
+          "Möglichkeit, SQL Server-Instanzen auf zuvor hinzugefügten Linux-Computern hinzuzufügen"
+        ]
+      },
+      {
+        "version": "14.4.0",
+        "date": "1. Dezember 2025",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "Zertifikatauthentifizierung für Linux PostgreSQL-Server in der Vorschau",
+          "Unterstützung für PostgreSQL 18",
+          "Benutzerdefinierter Text kann zu Warnungs-E-Mail-Benachrichtigungen hinzugefügt werden",
+          "Überwachen Sie MySQL-Instanzen auf AWS Aurora",
+          "Berechtigungsüberwachung für Azure Managed Instances verfügbar"
+        ]
+      },
+      {
+        "version": "14.5.0",
+        "date": "11. Dezember 2025",
+        "docs_url": "https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html",
+        "highlights": [
+          "KI-gestützte Abfrageanalyse unterstützt jetzt Oracle und MySQL zusätzlich zu SQL Server und PostgreSQL",
+          "Tags können jetzt auf SQL Server- und PostgreSQL-Datenbanken angewendet werden für bessere Organisation"
         ]
       }
     ]
