@@ -445,16 +445,36 @@
         
           
           
-          <span class="text-xs text-gray-400">20. Juli 2026 – 12. November 2026</span>
+          <span class="text-xs text-gray-400">21. Juli 2026 – 19. November 2026</span>
         
       </div>
 
       
-        <p class="text-gray-600 leading-relaxed mb-6 [&_a]:font-semibold [&_a]:underline [&_a]:decoration-gray-300 [&_a]:underline-offset-2 [&_a]:hover:decoration-gray-600">Aktuelle Updates bringen leistungsstarke Drift-Erkennung und Deployment-Funktionen zu Flyway Desktop, wobei <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html">manuelles Deployment nun vor dem Anwenden von Änderungen auf Datenbank-Drift prüft</a>, während <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html">automatisierte Deployment-Workflows ohne Git-Repository generiert werden können</a>. Die CLI hat erweiterte Datenbankunterstützung mit <a href="https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html">Databricks Lakebase jetzt als eigenständiger Datenbanktyp mit interaktivem OAuth-Anmelden</a> und <a href="https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html">dem Docker-Provisioner, der aus der Vorschau in allgemeine Verfügbarkeit übergeht</a>. Wichtige Workflow-Verbesserungen umfassen <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html">Snowflake- und Databricks-Erweiterte Funktionen nun allgemein verfügbar</a>, <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html">objektebenengestütztes Verlauf, mit dem Sie einzelne Datenbankobject-Änderungen verfolgen und KI-gestützte Erklärungen dessen erhalten, was sich in jedem Commit geändert hat</a>, und <a href="https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html">verbesserte Code-Überprüfung mit der Möglichkeit, einzelne Regex-Regeln auszuschließen und Verstöße auf ihren spezifischen Zeilen zu sehen</a>.</p>
+        <p class="text-gray-600 leading-relaxed mb-6 [&_a]:font-semibold [&_a]:underline [&_a]:decoration-gray-300 [&_a]:underline-offset-2 [&_a]:hover:decoration-gray-600">Aktuelle Updates bringen leistungsstarke neue Funktionen für Datenbankmanagement und Deployment-Automatisierung. <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html">Automatisiertes Deployment</a> funktioniert jetzt ohne Git-Anforderung, was die Erstellung von Deployment-Skripten für jedes Projekt vereinfacht, während <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html">Drift-Erkennung bei manuellen Deployments</a> es Ihnen ermöglicht, Schemaunterschieden zu identifizieren und zu handhaben, bevor sie Probleme verursachen. Die erweiterte Datenbankunterstützung wurde ausgebaut mit <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html">Snowflake- und Databricks-Erweiterfunktionen, die nun allgemein verfügbar sind</a>, und <a href="https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html">interaktive Anmeldung bei Databricks Lakebase</a> eliminiert die Notwendigkeit, Anmeldedaten zu speichern. Im Hintergrund werden <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html">Snapshots standardmäßig während Deployments gespeichert</a>, was Rollback-Funktionen und Drift-Analyse ohne manuelle Konfiguration ermöglicht.</p>
       
 
       
       <div class="flex flex-col gap-4">
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 ">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v13.13.0</span>
+                <span class="text-sm text-gray-400">19. November 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Flyway Gradle Plugin funktioniert jetzt auf Java 17 und später, wodurch die Anforderung für Java 25 entfällt
+                </li>
+              
+            </ul>
+          </div>
         
           <div class="bg-white border border-gray-200 rounded-xl p-6 ">
             <div class="flex items-center justify-between mb-3">
@@ -470,37 +490,17 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Offline-Lizenzen direkt bereitstellen, ohne einen Dateipfad anzugeben – vereinfacht die Lizenzverwaltung für isolierte Umgebungen
+                  Offline-Lizenzberechtigung kann direkt als Parameter bereitgestellt werden, wodurch die Verwaltung separater Berechtigungsdateien entfällt
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Docker-Provisioner ist nun für die Produktionsnutzung allgemein verfügbar
+                  Docker Provisioner ist nicht mehr in der Vorschau und einsatzbereit
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Flyway MCP-Server-Tools funktionieren nun ohne Lizenz für Kernfunktionen wie Code-Überprüfung und Test-Migration
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 ">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.11.4</span>
-                <span class="text-sm text-gray-400">9. November 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Generieren Sie automatisierte Deployment-Skripte (GitHub Actions, Bash, PowerShell) für jedes Projekt ohne Git-Repository
+                  Flyway Insights erhält jetzt Deployment-Ergebnisse bei Verwendung von nativen Konnektoren, was Ihnen bessere Übersicht über Ihre Deployments bietet
                 </li>
               
             </ul>
@@ -520,7 +520,7 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Laden Sie TOML-Konfigurationsdateien in Maven- und Gradle-Plugins für saubere, wartbare Build-Konfigurationen
+                  Maven- und Gradle-Plugins können jetzt TOML-Konfigurationsdateien laden, was die Verwaltung komplexer Projektkonfigurationen vereinfacht
                 </li>
               
             </ul>
@@ -540,17 +540,17 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Check-Berichte warnen nun, wenn driftete Objekte durch ein Deployment geändert werden – hilft Ihnen, unbeabsichtigte Änderungen zu erkennen
+                  Check-Reports warnen Sie jetzt, wenn driftete Objekte durch Ihr Deployment geändert werden, um unerwartete Schemaänderungen zu verhindern
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Verarbeiten Sie S3-Buckets mit mehr als 1.000 Migrationen
+                  Flyway kann jetzt mehr als 1000 Migrationen aus einem S3-Bucket verarbeiten, wodurch eine frühere Einschränkung für große Projekte entfällt
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  SQL Server Drift-Integrations-Migrationen enthalten nun Prüfungen zur Objektexistenz und ermöglichen sichere Wiederholungen gegen Datenbanken, die diese Objekte bereits enthalten
+                  SQL Server Drift Incorporate Migrationen enthalten jetzt Existenzprüfungen für Objekte, sodass sie sicher gegen Datenbanken funktionieren, die bereits die drifteten Objekte enthalten
                 </li>
               
             </ul>
@@ -559,44 +559,14 @@
           <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
             <div class="flex items-center justify-between mb-3">
               <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.11.0</span>
-                <span class="text-sm text-gray-400">29. Oktober 2026</span>
+                <span class="text-sm font-semibold text-gray-900">v13.11.1</span>
+                <span class="text-sm text-gray-400">21. Oktober 2026</span>
               </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+              <a href="https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
                 Vollständige Release Notes →
               </a>
             </div>
             <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Manuelle Deployment-Seite prüft nun die Zieldatenbank auf Drift vor dem Deployment, mit Optionen zum Integrieren, Filtern, Rückgängigmachen oder Ignorieren von drifteten Objekten
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.10.10</span>
-                <span class="text-sm text-gray-400">26. Oktober 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Snowflake-Erweiterte Funktionen sind nun allgemein verfügbar
-                </li>
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Databricks-Erweiterte Funktionen sind nun allgemein verfügbar
-                </li>
               
             </ul>
           </div>
@@ -615,37 +585,17 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Code-Überprüfungsprofile können nun einzelne Regex-Regeln nach Regelcode ausschließen für granularere Kontrolle der Richtlinienerzwingung
+                  Code-Review-Profile können jetzt einzelne Regeln nach Regelcode ausschließen, was Ihnen präzisere Kontrolle über die anwendbaren Prüfungen bietet
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Code-Überprüfungsberichte zeigen nun die exakte Zeile an, die jeden Verstoß enthält, für einfacheres Debugging
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.10.8</span>
-                <span class="text-sm text-gray-400">20. Oktober 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Schema-Modell-Verlaufsvorschau zeigt aktuelle Commits über Ihr gesamtes Schema und kann nach einzelnen Objekten filtern, um Änderungen im Laufe der Zeit zu verfolgen
+                  Code-Review-Reports zeigen jetzt die genaue Zeile mit jeder Verletzung an, was die Lokalisierung und Behebung von Problemen beschleunigt
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Snowflake-Verbindungsdialog hat nun dedizierte Felder für Server-Hostname, Warehouse, Datenbank, Rolle und Authentifizierungsmethode
+                  Docker Provisioner erstellt Datenbanken jetzt in dedizierten, isolierten Umgebungen statt in System-Schemas, was Konflikte reduziert und die Sicherheit verbessert
                 </li>
               
             </ul>
@@ -665,47 +615,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Flyway MCP fügt ein neues Test-Migrate-Tool hinzu, das ausstehende Migrationsskripte gegen Ihre Shadow-Datenbank ausführt
+                  Databricks- und Redshift-Verbindungen ändern die JDBC-Eigenschaften, die Sie konfigurieren, nicht mehr, um sicherzustellen, dass Ihre Verbindungseinstellungen wie beabsichtigt funktionieren
                 </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.10.7</span>
-                <span class="text-sm text-gray-400">14. Oktober 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Objektebenengestützter Verlauf ist nun allgemein verfügbar und ermöglicht die Verfolgung von Änderungen an einzelnen Datenbankobjekten im Laufe der Zeit
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.10.6</span>
-                <span class="text-sm text-gray-400">14. Oktober 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Databricks-Lakehouse-Verbindungen können sich nun interaktiv über den Browser mit OAuth anmelden – eliminiert die Notwendigkeit, Anmeldeinformationen zu verwalten
+                  Snowflake-Verbindungen von JDBC-URLs funktionieren jetzt zuverlässig auf Java 16 und später ohne manuelle Workarounds
                 </li>
               
             </ul>
@@ -725,47 +640,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Neuer Lakebase-Property-Resolver ermöglicht die Verbindung zu Databricks Lakebase mit interaktivem Anmelden ohne gespeicherte Anmeldeinformationen
+                  Plugin-Parameter wie undoSqlMigrationPrefix können jetzt pro Umgebung in der TOML-Konfiguration festgelegt werden, was Ihnen umgebungsspezifische Kontrolle ohne Code-Änderungen bietet
                 </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.10.4</span>
-                <span class="text-sm text-gray-400">6. Oktober 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Oracle-Schemanamen behalten nun ihre ursprüngliche Schreibweise in Deployment-Skripten mit neuer Vorschauoption
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.10.3</span>
-                <span class="text-sm text-gray-400">1. Oktober 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Automatische Protokollbereinigung löscht Dateien älter als einen Monat (konfigurierbar), um Ihre Installation ordentlich zu halten
+                  Neuer Databricks Lakebase Property Resolver ermöglicht interaktive Anmeldung ohne gespeicherte Anmeldedaten, was die Sicherheit verbessert
                 </li>
               
             </ul>
@@ -785,77 +665,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Oracle-Vergleiche unterstützen nun die Beibehaltung der Identifier-Schreibweise, um Schemanamen in Deployment-Skripten genau so zu halten, wie Oracle sie speichert
+                  Oracle-Vergleiche unterstützen jetzt die Beibehaltung der Identifier-Schreibweise in Deployment-Skripten, was Ihre ursprünglichen Schema-Benennungskonventionen beibehält
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Neue Flyway-Report-Implementierung ist nun standardmäßig aktiviert mit verbesserter Formatierung und Datenpräsentation
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.10.2</span>
-                <span class="text-sm text-gray-400">29. September 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Konfigurieren Sie die Veröffentlichung auf Flyway Insights direkt aus den Projekteinstellungen ohne manuelle Konfiguration
-                </li>
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  KI-generierte Migrationsbeschreibungen sind nun kürzer, um Windows-Pfad-zu-lang-Fehler bei komplexen Dateinamen zu vermeiden
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.9.1</span>
-                <span class="text-sm text-gray-400">17. September 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Objektebenengestützter Verlauf enthält nun eine Schaltfläche &#39;Diese Änderung erklären&#39;, die Redgate AI verwendet, um zu beschreiben, was ein Commit geändert hat
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.9.0</span>
-                <span class="text-sm text-gray-400">15. September 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Snowflake-Erweiterte Funktionen sind nun in öffentlicher Vorschau verfügbar
+                  Neue Flyway Report Implementierung ist jetzt standardmäßig aktiviert, mit verbesserter Funktionalität und Performance
                 </li>
               
             </ul>
@@ -875,7 +690,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Snapshot-Verlauf-Funktion wird nun auf Snowflake unterstützt, um Datenbankstatusänderungen im Laufe der Zeit zu verfolgen
+                  Snowflake Snapshot-Verlauf wird jetzt unterstützt, so dass Sie Schemaänderungen im Laufe der Zeit nachverfolgten und analysieren können
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Drift-Ergebnisse werden in Flyway Pipelines für jede Drift-Prüfung mit aktiviertem publishResult veröffentlicht, was Ihnen zentrale Übersicht über Schema-Drift bietet
                 </li>
               
             </ul>
@@ -884,10 +704,10 @@
           <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
             <div class="flex items-center justify-between mb-3">
               <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.8.4</span>
-                <span class="text-sm text-gray-400">14. September 2026</span>
+                <span class="text-sm font-semibold text-gray-900">v13.7.0</span>
+                <span class="text-sm text-gray-400">15. September 2026</span>
               </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+              <a href="https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
                 Vollständige Release Notes →
               </a>
             </div>
@@ -895,12 +715,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Snowflake Postgres wird nun als eigenständiger Datenbanktyp unterstützt
+                  Neues Test Migrate-Tool in Flyway MCP führt ausstehende Migrationen gegen Ihre Shadow Database vor Production Deployment durch
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Databricks-Verbindungsdialog hat nun dedizierte Felder für Server-Hostname, Port, HTTP-Pfad und Katalog
+                  Flyway MCP unterstützt jetzt 3-seitigen Diff, so dass Sie Schema-Modelländerungen gegen Baseline und Entwicklungsdatenbank vergleichen können
                 </li>
               
             </ul>
@@ -920,32 +740,17 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Dry-Run-Berichte enthalten nun eine Deployment-Übersichtstabelle, die zeigt, was bereitgestellt wird
+                  Deployment-Übersichtstabelle zu Dry-Run-Reports hinzugefügt, die Ihnen eine klare Zusammenfassung dessen bietet, was bereitgestellt wird
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Snowflake Postgres wird nun als unterstützter PostgreSQL-abgeleiteter Datenbanktyp erkannt
+                  Snowflake Postgres wird jetzt als unterstützter PostgreSQL-derivative Datenbanktyp erkannt
                 </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.8.3</span>
-                <span class="text-sm text-gray-400">9. September 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Objektebenengestützter Verlauf ist nun standardmäßig in der Enterprise-Edition als Vorschaufunktion aktiviert
+                  Code-Analyse kann jetzt bestimmte Regelgruppen ausschließen, so dass Sie nur Verstöße melden, die für Ihr Schema-Modell relevant sind
                 </li>
               
             </ul>
@@ -965,27 +770,7 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Flyway-Debug-Protokolle zeigen nun endgültige Konfigurationsparameter und den Ursprung jedes Werts für einfachere Fehlerbehebung
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.8.0</span>
-                <span class="text-sm text-gray-400">27. August 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Snapshots werden nun während Deployments automatisch gespeichert und ermöglichen Drift-Analyse und Rollbacks ohne zusätzliche Konfiguration
+                  Debug-Logs zeigen jetzt die endgültigen Konfigurationsparameter und ihre Herkunft an, was die Fehlerbehebung vereinfacht
                 </li>
               
             </ul>
@@ -1005,7 +790,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Flyway verwendet automatisch die Proxy-Konfiguration Ihres Betriebssystems für bessere Unterstützung von Enterprise-Netzwerken
+                  Flyway verwendet automatisch die Proxy-Konfiguration Ihres Betriebssystems, was die Setup-Komplexität für vernetzte Umgebungen reduziert
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Snowflake Parser unterstützt jetzt AGENT IF EXISTS Klausel, was die Kompatibilität mit den neuesten Snowflake-Funktionen verbessert
                 </li>
               
             </ul>
@@ -1014,10 +804,25 @@
           <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
             <div class="flex items-center justify-between mb-3">
               <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.6.5</span>
-                <span class="text-sm text-gray-400">5. August 2026</span>
+                <span class="text-sm font-semibold text-gray-900">v13.3.0</span>
+                <span class="text-sm text-gray-400">13. August 2026</span>
               </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+              <a href="https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v13.2.0</span>
+                <span class="text-sm text-gray-400">6. August 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
                 Vollständige Release Notes →
               </a>
             </div>
@@ -1025,7 +830,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Neue Seite für automatisiertes Deployment ist nun in öffentlicher Vorschau für die Generierung von CI/CD-Workflows verfügbar
+                  CockroachDB wird jetzt als eigenständiges Datenbankmodul mit dedizierter Unterstützung bereitgestellt
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  JSON-Ergebnisse enthalten jetzt UTC-Offset für Zeitstempel, was die Konsistenz über Deployments und Reporting verbessert
                 </li>
               
             </ul>
@@ -1045,72 +855,17 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Databricks Lakebase wird nun als unterstützter Datenbanktyp in öffentlicher Vorschau mit interaktivem OAuth-Anmelden erkannt
+                  Deploy-Befehl meldet jetzt Ausführungszeit in Millisekunden, was Ihnen bei der Verfolgung von Performance und Optimierung von Deployments hilft
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Snapshot-Verlauf wird nun auf Databricks unterstützt, um Statusänderungen im Laufe der Zeit zu verfolgen
+                  Databricks Lakebase wird jetzt als unterstützter PostgreSQL-derivative Datenbanktyp erkannt, was Ihre Plattformoptionen erweitert
                 </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.6.4</span>
-                <span class="text-sm text-gray-400">29. Juli 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Benachrichtigungen werden nun automatisch nach 20 Sekunden ausgeblendet, während ein Countdown-Timer angezeigt wird – hält Ihren Workflow sauberer
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.6.3</span>
-                <span class="text-sm text-gray-400">28. Juli 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Databricks Lakebase wird nun als eigenständiger Datenbanktyp separate von Databricks Lakehouse unterstützt
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v9.6.2</span>
-                <span class="text-sm text-gray-400">21. Juli 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Vollständige Release Notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Fügen Sie die ONLINE-Klausel-Option für Oracle Index-Erstellungsskripte hinzu, um Ausfallzeiten während Deployments zu minimieren
+                  Snapshot-Verlauf wird jetzt auf Databricks unterstützt, was historische Drift-Verfolgung und -Analyse ermöglicht
                 </li>
               
             </ul>
@@ -1130,17 +885,562 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Neue IncludeOnlineIndexCreation-Option für Oracle ermöglicht Online-Index-Erstellung, um Ausfallzeiten zu minimieren
+                  Oracle Deployments können jetzt ONLINE Klausel in Index-Erstellungsskripten enthalten, was die Index-Erstellung ohne Tabellensperren ermöglicht
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Flyway MCP-Server ist nun verfügbar und stellt Entwicklungszeit-Tools bereit, die ein KI-Agent aufrufen kann
+                  Flyway MCP Server ist jetzt verfügbar und stellt Entwicklungs-Zeit-Tools bereit, die KI-Agenten für Migrationen und State-Based Deployments nutzen können
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.11.6</span>
+                <span class="text-sm text-gray-400">12. November 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.11.5</span>
+                <span class="text-sm text-gray-400">10. November 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Docker Provisioner ist nicht mehr in der Vorschau und einsatzbereit
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.11.4</span>
+                <span class="text-sm text-gray-400">9. November 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Automatisiertes Deployment benötigt kein Git-Repository mehr, so dass Sie Deployment-Skripte für jedes Projekt generieren können
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.10.10</span>
+                <span class="text-sm text-gray-400">26. Oktober 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Snowflake Advanced Capabilities Unterstützung ist jetzt allgemein verfügbar
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  CockroachDB wird nun als eigenständiges Datenbankmodul mit dedizierter Unterstützung bereitgestellt
+                  Databricks Advanced Capabilities Unterstützung ist jetzt allgemein verfügbar
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.10.8</span>
+                <span class="text-sm text-gray-400">20. Oktober 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Schema-Modellverlauf zeigt jetzt aktuelle Commits über Ihr gesamtes Schema und kann auf einzelne Objekte gefiltert werden
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Snowflake-Verbindungsdialog hat jetzt dedizierte Felder für Server-Hostname, Warehouse, Datenbank und Rolle, was die Konfiguration vereinfacht
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.10.7</span>
+                <span class="text-sm text-gray-400">14. Oktober 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Object-Level-Verlauf ist jetzt allgemein verfügbar, so dass Sie Änderungen an spezifischen Datenbankobjekten im Laufe der Zeit verfolgten können
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.10.6</span>
+                <span class="text-sm text-gray-400">14. Oktober 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Databricks Lakehouse Verbindungen können sich jetzt interaktiv über den Browser mit OAuth anmelden, wodurch die Verwaltung von Anmeldedaten entfällt
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.11.0</span>
+                <span class="text-sm text-gray-400">29. Oktober 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Manuelle Deployment-Seite kann jetzt die Zieldatenbank auf Drift prüfen und driftete Objekte einbinden, filtern, zurücksetzen oder ignorieren, bevor sie bereitgestellt werden
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.10.4</span>
+                <span class="text-sm text-gray-400">6. Oktober 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Oracle Schema-Namen können jetzt ihre ursprüngliche Schreibweise in Deployment-Skripten beibehalten, um Konsistenz mit Ihren Benennungskonventionen zu gewährleisten
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.10.3</span>
+                <span class="text-sm text-gray-400">1. Oktober 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Protokolldateien, die älter als ein Monat sind, werden jetzt automatisch gelöscht, was die Speicherplatznutzung reduziert
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.10.2</span>
+                <span class="text-sm text-gray-400">29. September 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Von KI generierte Migrationsbeschreibungen sind jetzt kürzer (maximal 50 Zeichen), was Fehler bei Windows-Pfadlänge verhindert
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Die Veröffentlichung in Flyway Insights kann jetzt direkt in den Projekteinstellungen konfiguriert werden
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.10.1</span>
+                <span class="text-sm text-gray-400">24. September 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.10.0</span>
+                <span class="text-sm text-gray-400">22. September 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Das Deployment speichert jetzt standardmäßig einen Snapshot und aktiviert automatisch Drift-Analyse und Rollbacks ohne manuelle Konfiguration
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.9.1</span>
+                <span class="text-sm text-gray-400">17. September 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Object-Level-Verlauf hat jetzt eine Schaltfläche &#39;Diese Änderung erklären&#39;, die Redgate KI verwendet, um zu beschreiben, was ein Commit mit einem spezifischen Objekt getan hat
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.9.0</span>
+                <span class="text-sm text-gray-400">15. September 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Snowflake Advanced Capabilities Unterstützung ist jetzt in öffentlicher Vorschau verfügbar
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Deploy-Registerkarte aktualisiert Migrationen jetzt automatisch nach Änderungen, die an anderer Stelle im Projekt vorgenommen werden
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.8.4</span>
+                <span class="text-sm text-gray-400">14. September 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Snowflake Postgres wird jetzt als eigenständiger Datenbanktyp unterstützt
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Databricks-Verbindungsdialog hat jetzt dedizierte Felder für Server-Hostname, Port, HTTP-Pfad und Katalog
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.8.3</span>
+                <span class="text-sm text-gray-400">9. September 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Object-Level-Verlauf ist jetzt standardmäßig als Vorschaufunktion auf Enterprise Edition aktiviert
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Schema-Modell-Seite zeigt jetzt eine Warnung an, wenn es upstream Änderungen in der Versionskontrolle gibt, automatisch im Hintergrund überprüft
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.8.2</span>
+                <span class="text-sm text-gray-400">8. September 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Migrationsskript-Seite zeigt jetzt eine klare Verbindungsfehlermeldung anstelle der irreführenden Meldung &#39;Keine Migrationen gefunden&#39;
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.8.1</span>
+                <span class="text-sm text-gray-400">3. September 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Vergleichsfilter können jetzt für Databricks Lakebase Projekte konfiguriert werden
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.8.0</span>
+                <span class="text-sm text-gray-400">27. August 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Das Deployment zu einer nicht leeren Zieldatenbank, die noch nie eine Baseline hatte, bietet jetzt an, sie zu baseline und fortzufahren
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.7.2</span>
+                <span class="text-sm text-gray-400">21. August 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Manuelle Deployment-Review-Drawer zeigt jetzt eine dedizierte Zusammenfassung dessen, was bereitgestellt wurde
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.7.1</span>
+                <span class="text-sm text-gray-400">19. August 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.7.0</span>
+                <span class="text-sm text-gray-400">11. August 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Code-Review-Richtlinien können jetzt direkt in Flyway Desktop vom Projekteinstellungsbildschirm aus konfiguriert werden
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.6.5</span>
+                <span class="text-sm text-gray-400">5. August 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Automatisierte Deployment-Seite ist jetzt in öffentlicher Vorschau für die Erstellung und Verwaltung von Deployment-Workflows verfügbar
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.6.4</span>
+                <span class="text-sm text-gray-400">29. Juli 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.6.3</span>
+                <span class="text-sm text-gray-400">28. Juli 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Databricks Lakebase wird jetzt als eigenständiger Datenbanktyp unterstützt, wobei der vorhandene Databricks-Datenbanktyp in Databricks Lakehouse (Unity Catalog) umbenannt wird
+                </li>
+              
+            </ul>
+          </div>
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v9.6.2</span>
+                <span class="text-sm text-gray-400">21. Juli 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Vollständige Release Notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Oracle Index-Erstellungsskripte können jetzt die ONLINE Klausel enthalten, um Tabellensperren während der Index-Erstellung zu verhindern
                 </li>
               
             </ul>
@@ -1154,9 +1454,9 @@
           onclick="toggleReleases()"
           class="mt-4 text-sm font-medium hover:underline bg-transparent border-0 cursor-pointer p-0"
           style="color:#e8392d;"
-          data-more-text="28 ältere Releases anzeigen ↓"
+          data-more-text="42 ältere Releases anzeigen ↓"
           data-fewer-text="Weniger Releases anzeigen ↑">
-          28 ältere Releases anzeigen ↓
+          42 ältere Releases anzeigen ↓
         </button>
         <script>
           function toggleReleases() {
@@ -1171,10 +1471,10 @@
 
       
         <p class="text-xs text-gray-400 mt-3">
-          Zuletzt aktualisiert am 2026-11-15
+          Zuletzt aktualisiert am 2026-11-22
           
           
-            · Zeigt Änderungen bis 20. Juli 2026
+            · Zeigt Änderungen bis 21. Juli 2026
           
         </p>
       
