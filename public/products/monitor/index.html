@@ -415,16 +415,51 @@
         
           
           
-          <span class="text-xs text-gray-400">May 28, 2026 – December 2, 2026</span>
+          <span class="text-xs text-gray-400">May 28, 2026 – December 10, 2026</span>
         
       </div>
 
       
-        <p class="text-gray-600 leading-relaxed mb-6 [&_a]:font-semibold [&_a]:underline [&_a]:decoration-gray-300 [&_a]:underline-offset-2 [&_a]:hover:decoration-gray-600">Recent updates bring powerful new capabilities for monitoring PostgreSQL, enhanced security features, and improved performance across the platform. <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html">PostgreSQL now supports blocking process analysis</a>, <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html">pgBackRest backup monitoring</a>, and <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html">Google Cloud AlloyDB support</a>, while <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html">SSH host key pinning</a> strengthens security posture. Performance improvements include <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html">faster alert page loading on large estates</a> and <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html">enhanced MCP tools with new database-agnostic capabilities</a> that work across SQL Server, PostgreSQL, Oracle, MySQL, and MongoDB.</p>
+        <p class="text-gray-600 leading-relaxed mb-6 [&_a]:font-semibold [&_a]:underline [&_a]:decoration-gray-300 [&_a]:underline-offset-2 [&_a]:hover:decoration-gray-600">Recent releases bring powerful new capabilities for monitoring modern database environments. <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html">PostgreSQL monitoring now extends to Windows environments and Google Cloud AlloyDB</a>, while <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html">pgBackRest backup monitoring</a> adds support for self-managed PostgreSQL backups. Enterprise customers gain significant security visibility with <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html">Microsoft Entra ID monitoring and new SQL Audit capabilities for permission changes</a>. The platform has also enhanced blocking process detection to cover PostgreSQL, improved alert configuration portability across servers, and introduced <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html">Redgate Assistant for AI-powered query and alert analysis</a>.</p>
       
 
       
       <div class="flex flex-col gap-4">
+        
+          <div class="bg-white border border-gray-200 rounded-xl p-6 ">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-3">
+                <span class="text-sm font-semibold text-gray-900">v14.44.0</span>
+                <span class="text-sm text-gray-400">December 10, 2026</span>
+              </div>
+              <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
+                Full release notes →
+              </a>
+            </div>
+            <ul class="flex flex-col gap-1.5">
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Blocking process alert now monitors PostgreSQL sessions and prepared transactions, bringing consistency across database platforms
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Blocking process alert can now measure elapsed blocking time instead of total blocked time, giving clearer visibility into blocking impact
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Enterprise: Configuration compliance templates now combine server and database checks with unified scoring for easier compliance tracking
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Redgate Assistant now understands the context of your server overview page for all supported database platforms
+                </li>
+              
+            </ul>
+          </div>
         
           <div class="bg-white border border-gray-200 rounded-xl p-6 ">
             <div class="flex items-center justify-between mb-3">
@@ -440,22 +475,17 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  PostgreSQL 19 is now supported for monitoring
+                  Support for PostgreSQL 19 is now available
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Oracle wait analysis now available through the get_top_waits MCP tool
+                  Get top waits MCP tool now supports Oracle instances and containers for detailed wait analysis
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  PostgreSQL 14+ can now analyze which queries are waiting on specific events using the get_queries_per_wait MCP tool
-                </li>
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Azure SQL databases added to suspended servers are now automatically suspended as well
+                  Get queries per wait MCP tool now supports PostgreSQL 14 and later to help identify queries affected by specific wait events
                 </li>
               
             </ul>
@@ -475,38 +505,33 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  PostgreSQL instances now show blocking process chains with total blocking time and full session dependencies
+                  PostgreSQL instances now show blocking processes in the History tab with full chain visualization and blocking duration metrics
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Instance-level metrics now available for PostgreSQL, MySQL, Oracle and MongoDB through the get_metrics MCP tool
+                  Extended get metrics MCP tool to retrieve instance-level metrics for PostgreSQL, MySQL, Oracle and MongoDB
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Custom message parameter chips in notification settings can now be automatically inserted into messages
+                  Notification settings now let you easily add custom message parameters to your notifications
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  REST API v2 is now out of preview for Enterprise customers
+                  Enterprise: REST API v2 is now out of preview and fully supported
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Permissions page now includes Azure SQL Database servers, databases and users
-                </li>
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Analysis page metrics can now be hidden from graphs without removing them from the list
+                  Enterprise: Permissions page now includes Azure SQL Database servers, databases and users
                 </li>
               
             </ul>
           </div>
         
-          <div class="bg-white border border-gray-200 rounded-xl p-6 ">
+          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
             <div class="flex items-center justify-between mb-3">
               <div class="flex items-center gap-3">
                 <span class="text-sm font-semibold text-gray-900">v14.41.0</span>
@@ -520,7 +545,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  PostgreSQL wait event analysis now supported for PostgreSQL instances and Aurora clusters via the get_top_waits MCP tool
+                  Get top waits MCP tool now supports PostgreSQL instances and Aurora clusters for comprehensive wait event analysis
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Redgate Monitor now implements SSH host key pinning for enhanced security when monitoring Linux servers
                 </li>
               
             </ul>
@@ -540,17 +570,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  SSH connections are now pinned to specific host keys for improved security
+                  Redgate Assistant is now generally available to help you analyze queries and alerts
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Redgate Assistant is now generally available across the platform
-                </li>
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Dates and times now display consistently according to your 12-hour or 24-hour clock preferences
+                  Dates and times are now displayed consistently throughout the product, respecting your 12-hour or 24-hour clock preference
                 </li>
               
             </ul>
@@ -570,27 +595,32 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Google Cloud AlloyDB for PostgreSQL is now supported
+                  PostgreSQL instances running on Google Cloud AlloyDB for PostgreSQL are now fully supported
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  PostgreSQL backup monitoring now available for self-managed instances using pgBackRest
+                  Self-managed PostgreSQL instances using pgBackRest can now have their backups monitored
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Backup overdue and Differential backup overdue alerts now support self-managed PostgreSQL with pgBackRest
+                  Backup overdue and Differential backup overdue alerts now support self-managed PostgreSQL instances with pgBackRest
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  PowerShell alert settings cmdlets now include optional -DatabaseEngine parameter for better cross-database compatibility
+                  PowerShell alert settings cmdlets now have an optional DatabaseEngine parameter for better cross-platform support
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Alert pages load considerably faster on large estates
+                  Top Queries data can now be exported to Excel for all monitored server types including SQL Server, PostgreSQL, Oracle, MySQL and MongoDB
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Alerts pages load considerably faster on large estates
                 </li>
               
             </ul>
@@ -610,17 +640,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Alert settings can now be copied across monitored servers from the Configuration page
+                  Alert settings can now be copied across monitored servers, saving time on configuration
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Microsoft Entra ID monitoring is now supported for Enterprise customers
-                </li>
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Database-agnostic MCP tools replace SQL Server-specific tools for broader database support
+                  Enterprise: Monitoring of Microsoft Entra ID is now supported for identity and access management oversight
                 </li>
               
             </ul>
@@ -640,27 +665,27 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Query analysis and Alert analysis are now powered by Redgate Assistant
+                  Query analysis and Alert analysis are now powered by Redgate Assistant for more intelligent insights
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Cloud migration recommendations now include SQL Server on Amazon EC2 with automatic pricing analysis
+                  Cloud migration tab now recommends SQL Server on Amazon EC2 in addition to Amazon RDS based on workload analysis
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Disk page now shows disks for all monitored Linux machines, not just SQL Server hosts
+                  Estate Disks page now shows disks for all monitored Linux machines, not just those running SQL Server
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Annotations can now be added, edited, and deleted directly on the Server Overview activity graph
+                  SQL Server top queries data can now be exported to Excel directly from the Server overview
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  SQL Server top queries data can now be exported to Excel
+                  You can now add, edit and delete annotations on the Server Overview activity graph to document deployments and configuration changes
                 </li>
               
             </ul>
@@ -680,17 +705,22 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Redgate Monitor MCP server now allows AI assistants like Claude Code to access read-only monitoring data
+                  Redgate Monitor MCP server lets you connect AI assistants like Claude Code or GitHub Copilot to get read-only data insights
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Baselines now shown on report analysis tiles for better trend comparison
+                  Baselines are now shown on report analysis tiles for easier performance trending
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Blocking process grids can now be exported to CSV for further analysis
+                  Blocking process grids on the Server overview page can now be exported to CSV
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Server Overview activity graph now has an Annotations and Alerts filter to show or hide specific markers
                 </li>
               
             </ul>
@@ -710,27 +740,27 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Configuration compliance templates can now be limited to specific SQL Server versions and platforms
+                  Monitoring of PostgreSQL instances running on Windows is now supported
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  CIS SQL Server 2022 compliance template now certified by CIS
+                  Enterprise: Database-level configuration compliance template added for SQL Server 2022
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Database-level configuration compliance template added for SQL Server 2022
+                  Enterprise: Server and database-level templates added for SQL Server 2025, 2019, 2017 and 2016 using CIS benchmarks
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  PostgreSQL on Windows is now supported for monitoring
+                  Security alerts category is now visible for all customers, with Enterprise features clearly indicated
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  New CIS Benchmark templates available for SQL Server 2025, 2019, 2017, and 2016
+                  On Configuration Compliance page, CIS templates for SQL Server 2022 and 2025 are now certified by CIS
                 </li>
               
             </ul>
@@ -750,17 +780,22 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Custom metrics are now disabled by default on new installations for improved security
+                  You can now choose which Windows user account runs the Base Monitor service independently of repository connection settings
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Base Monitor Windows service can now run as a specific Windows user, group Managed Service Account, or Local System independently
+                  Enterprise: Disk usage endpoint added to REST API v2 to fetch current disk usage data across your estate
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Disk usage endpoint added to REST API v2 for Enterprise customers
+                  SQL Server connection properties can now be edited when adding servers hosted on Google Cloud
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Enterprise: Configuration compliance now offers dropdown options for product version, edition and collation
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
@@ -785,7 +820,7 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Cloud migration planning page now available to preview moving SQL Server instances to AWS RDS
+                  Estate Cloud costs page now has a Cloud migration tab to plan SQL Server moves to AWS RDS with instance recommendations
                 </li>
               
             </ul>
@@ -805,12 +840,7 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Custom metric alert text queries can now return multiple values displayed as tables in alerts and emails
-                </li>
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Disk usage now shows for Azure Managed Instances
+                  Custom metric alert text queries can now return multiple columns or rows, displayed as tables in alert details and emails
                 </li>
               
             </ul>
@@ -830,27 +860,27 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Redgate Assistant (preview) now available on Server overview pages for SQL Server on Windows
+                  Redgate Assistant (preview) is now available on Server overview pages for SQL Server on Windows
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Azure Flex hosts can authenticate using user-assigned managed identity
+                  Azure Flex hosts can now authenticate using user-assigned managed identity
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  New PostgreSQL Aurora DB instance view to graph CloudWatch metrics across cluster instances
+                  Enterprise: Preview of REST API v2 now available with endpoints to list monitored servers and query metric data
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  MongoDB can now connect over TLS with options for self-signed certificates and custom timeouts
+                  New PostgreSQL Aurora DB instance view to graph CloudWatch metrics across all instances in your cluster
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  REST API v2 (preview) now available for Enterprise customers with endpoints for servers and metric data
+                  MongoDB instances can now be configured to connect over TLS with options for self-signed certificates and custom timeouts
                 </li>
               
             </ul>
@@ -870,22 +900,37 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Improved Reports experience is now the default with enhanced tiles and modern interface
+                  Improved Reports experience is now the default, featuring enhanced tiles and modern interface
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Cleared alerts now automatically uncleared if severity subsequently increases
+                  New alert type for repeated login failures raised when SQL Server login failures exceed thresholds within a time window
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  MongoDB replica set secondaries can now be monitored
+                  New alert type for PostgreSQL table bloat when dead tuples exceed configured thresholds
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  CIS SQL Server 2022 templates updated to v1.3.0 for Enterprise customers
+                  Configuration tab added to PostgreSQL server overview showing instance parameters and recommendations
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Enterprise: Security user role added for read-only access to Security pages without full admin access
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  New cluster and availability group overview pages are now the default experience
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  New MCP tools to retrieve top blocking processes for SQL Server instances
                 </li>
               
             </ul>
@@ -905,7 +950,7 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  PowerShell EncryptConnection parameter now accepts Optional, Mandatory and Strict for better encryption control
+                  PowerShell EncryptConnection parameter now accepts Optional, Mandatory and Strict for more explicit control
                 </li>
               
             </ul>
@@ -925,22 +970,37 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Redgate Monitor can now run in a Docker container
+                  Redgate Monitor can now run in a Docker container for improved deployment flexibility
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Redgate Assistant (preview) now available for query and alert analysis
+                  Redgate Assistant (preview) is now available for AI-powered query and alert analysis
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  MCP server (preview) now available for third-party integrations
+                  MCP server (preview) is now available for third-party AI assistant integration
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Alert notifications now include the value that triggered the alert and the threshold crossed
+                  Enterprise: SQL Server logon failure alert is now supported for Amazon RDS SQL Server instances
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Alert notifications now include the actual value that triggered the alert and the threshold crossed
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Instance Properties section added to Aurora PostgreSQL overview showing configuration details
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  New MCP tools added to retrieve top blocking processes for SQL Server instances
                 </li>
               
             </ul>
@@ -960,17 +1020,22 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Power BI Report Server status alert now available as a separate alert type
+                  New Power BI Report Server status alert to independently monitor Power BI Report Server
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  New Reports experience available with modern interface and improved layout
+                  New Reports experience now available with modern interface and improved layout
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  IO stalls alert now available for SQL Server and MySQL
+                  New IO stalls alert type for SQL Server and MySQL measuring average time IO operations spend waiting
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Read-only databases can now be included on Estate Backups page via new IncludeReadOnlyDatabasesInBackups setting
                 </li>
               
             </ul>
@@ -990,17 +1055,17 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Aurora PostgreSQL cluster monitoring completely reworked with detailed instance metrics and cluster events
+                  Aurora PostgreSQL cluster monitoring experience completely reworked with detailed instance metrics and cluster events
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Aurora clusters with auto-monitoring now automatically monitor writer instances as well as readers
+                  Aurora clusters with auto-monitoring enabled now automatically monitor writer instances in addition to readers
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Individual query execution monitoring now available for Azure SQL Database and Azure SQL Managed Instance
+                  Individual query execution monitoring now available for Azure SQL Database, Azure SQL Managed Instance and Google Cloud SQL for SQL Server
                 </li>
               
             </ul>
@@ -1020,17 +1085,17 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  SQL Audit is now out of preview for Enterprise customers
+                  Enterprise: SQL Audit is now out of preview and fully supported
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Virtual Machines page now shows per-disk details including space used, capacity, and IOPS
+                  Virtual Machines page now shows per-disk details including space used, capacity and average IOPS
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Virtual Machines page is now out of preview
+                  Virtual Machines page is now out of preview and production-ready
                 </li>
               
             </ul>
@@ -1050,12 +1115,17 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Google Cloud SQL monitoring now available for PostgreSQL instances
+                  Google Cloud SQL monitoring is now available for PostgreSQL instances
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
                   Virtual Machines page now lists SQL Server instances running on each machine with version and edition
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Enterprise: New database permission changes alert for SQL Server instances with SQL Audit enabled
                 </li>
               
             </ul>
@@ -1075,62 +1145,17 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Google Cloud SQL monitoring now available for SQL Server instances
+                  Google Cloud SQL monitoring is now available for SQL Server instances
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  New Cluster and Availability Group overview pages available in preview
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v14.22.0</span>
-                <span class="text-sm text-gray-400">June 25, 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Full release notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  New REST API documentation interface with faster performance and full searchability
-                </li>
-              
-            </ul>
-          </div>
-        
-          <div class="bg-white border border-gray-200 rounded-xl p-6 hidden release-extra">
-            <div class="flex items-center justify-between mb-3">
-              <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-gray-900">v14.20.0</span>
-                <span class="text-sm text-gray-400">June 10, 2026</span>
-              </div>
-              <a href="https://documentation.red-gate.com/monitor14/redgate-monitor-14-1+-release-notes-317489801.html" target="_blank" class="text-xs font-medium hover:underline" style="color:#e8392d;">
-                Full release notes →
-              </a>
-            </div>
-            <ul class="flex flex-col gap-1.5">
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  SQL Agent job monitoring now available for Contained Availability Groups with job definitions, history, and schedules
+                  Virtual Machines page now shows each machine&#39;s average network throughput over selected period
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Blocking tree viewer improved for better usability and control
-                </li>
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Estate Disk Usage page now caches data to reduce load times on subsequent refreshes
+                  New Cluster and Availability Group overview preview available with improved interface
                 </li>
               
             </ul>
@@ -1150,17 +1175,12 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Native ServiceNow and Microsoft Teams notifications now out of preview
-                </li>
-              
-                <li class="flex items-start gap-2 text-sm text-gray-600">
-                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
                   Individual query execution monitoring now available for Azure SQL Database and Azure SQL Managed Instance
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  PostgreSQL query plan history now distinguishes plans using different indexes
+                  PostgreSQL query plan history now distinguishes plans using different indexes for better visibility into index changes
                 </li>
               
             </ul>
@@ -1180,22 +1200,27 @@
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Linux host CPU utilization metrics now exclude I/O wait time for more accurate reporting
+                  Linux host CPU utilization now excludes I/O wait time for more accurate utilization metrics
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Amazon RDS and Azure Flex monitored entities can now be removed via PowerShell API
+                  Amazon RDS Host and Azure Flex entities can now be removed via PowerShell API
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  Query Executions tab now includes Spills column showing pages spilled to tempdb
+                  Added effective costs to Estate Virtual machines page alongside billed costs
                 </li>
               
                 <li class="flex items-start gap-2 text-sm text-gray-600">
                   <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
-                  New server role membership change alert available to track privilege changes
+                  Query Executions tab now shows Spills column tracking pages each query spilled to tempdb
+                </li>
+              
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-0.5" style="color:#e8392d;">&#10003;</span>
+                  Enterprise: New server role membership changes alert indicating privilege changes
                 </li>
               
             </ul>
@@ -1209,9 +1234,9 @@
           onclick="toggleReleases()"
           class="mt-4 text-sm font-medium hover:underline bg-transparent border-0 cursor-pointer p-0"
           style="color:#e8392d;"
-          data-more-text="Show 22 older releases ↓"
+          data-more-text="Show 21 older releases ↓"
           data-fewer-text="Show fewer releases ↑">
-          Show 22 older releases ↓
+          Show 21 older releases ↓
         </button>
         <script>
           function toggleReleases() {
@@ -1226,7 +1251,7 @@
 
       
         <p class="text-xs text-gray-400 mt-3">
-          Last updated 2026-12-06
+          Last updated 2026-12-13
           
           
             · Showing changes back to May 28, 2026
