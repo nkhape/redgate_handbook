@@ -1,48 +1,25 @@
 {
   "en": {
-    "fetched_at": "2026-12-13",
-    "summary": "Recent releases bring powerful new capabilities for database management and deployment automation. <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">Fabric SQL Database support is now available</a>, expanding your cloud platform options, while <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">manual deployments can now check for drift before deploying</a>, helping teams catch untracked changes before they cause problems. For automation teams, <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">automated deployment no longer requires Git</a>, making it easier to generate deployment scripts for any project, and <a href=\"https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html\">Snowflake now has snapshot history support</a> for better rollback and audit capabilities. Advanced authentication improvements include <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">interactive browser sign-in for Databricks</a> and simpler Microsoft Entra ID setup, while <a href=\"https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html\">publishing results to Flyway Insights now works with native connectors</a>, giving you better visibility into your deployments across all database types.",
+    "fetched_at": "2026-12-20",
+    "summary": "Recent Flyway releases bring powerful new capabilities for managing database changes at scale. <a href=\"https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html\">Environment groups</a> let you run commands against multiple databases simultaneously, while <a href=\"https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html\">AI-powered risk assessment</a> helps teams evaluate migration impact before deployment. <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">Fabric SQL Database support</a> and <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">Databricks interactive sign-in</a> expand database compatibility, while <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">drift detection on manual deployments</a> prevents untracked schema changes from reaching production. Desktop improvements include <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">automated deployment without Git</a> and streamlined Flyway Insights integration, making compliance and visibility easier for teams of any size.",
     "items": [
+      {
+        "version": "13.15.0",
+        "date": "December 16, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
+        "highlights": [
+          "Run any Flyway command against multiple environments in a group at once, cutting deployment time for multi-environment strategies",
+          "Use AI to assess the risk of your pending migrations before deployment, with detailed impact analysis based on your actual database structure",
+          "Get a single combined report showing which schema changes and migrations are shared across your environment groups, making it easy to spot inconsistencies",
+          "Cassandra Native Connectors mode is now fully supported without preview warnings, enabling faster connections to Cassandra databases"
+        ]
+      },
       {
         "version": "13.14.0",
         "date": "December 10, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Flyway Insights now records repair and undo results when you enable result publishing, giving you complete visibility into all deployment actions"
-        ]
-      },
-      {
-        "version": "9.12.3",
-        "date": "December 4, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Microsoft Entra ID authentication setup now includes helpful guidance and links to configuration documentation, reducing setup time and errors"
-        ]
-      },
-      {
-        "version": "9.12.2",
-        "date": "December 3, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Publishing results to Flyway Insights now uses your Flyway Desktop sign-in automatically, eliminating the need to manually configure email and personal access tokens"
-        ]
-      },
-      {
-        "version": "9.12.0",
-        "date": "November 30, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Fabric SQL Database support is now available in public preview, expanding your cloud platform options",
-          "SQL Server connections can now use Azure Active Directory Default authentication, allowing sign-in with existing credentials like those from az login without needing a tenant ID or client ID"
-        ]
-      },
-      {
-        "version": "9.11.7",
-        "date": "November 24, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Automated deployment scripts now deploy to environments in parallel as configured, speeding up multi-environment deployments",
-          "Bash and PowerShell deployment scripts now stop at the first failed command, preventing cascading errors from incomplete deployments"
+          "Flyway Insights now tracks repair and undo operations, giving you complete visibility into all database changes across your organization"
         ]
       },
       {
@@ -50,7 +27,7 @@
         "date": "November 19, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Flyway Gradle plugin now runs on Java 17 and later, removing the requirement for Java 25 and improving compatibility with your existing build infrastructure"
+          "Gradle plugin now works on Java 17 and later versions, eliminating compatibility issues with modern development environments"
         ]
       },
       {
@@ -58,16 +35,9 @@
         "date": "November 12, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "You can now supply offline license permits directly as a parameter, giving you more flexibility in how you manage offline licensing",
-          "License status now shows when it was last checked, with timezone information, so you understand the freshness of your license validation"
-        ]
-      },
-      {
-        "version": "9.11.4",
-        "date": "November 9, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Automated deployment no longer requires a Git repository, letting you generate GitHub Actions workflows, Bash scripts, and PowerShell scripts for any project"
+          "Supply offline license permits directly as a parameter, simplifying air-gapped deployments and reducing configuration steps",
+          "Docker provisioner mode is now production-ready and no longer marked as preview, fully supporting containerized database environments",
+          "Migrate and deploy results now publish to Flyway Insights when using native connectors, maintaining visibility across all connection types"
         ]
       },
       {
@@ -75,7 +45,7 @@
         "date": "November 5, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Maven and Gradle plugins can now load TOML configuration files, giving you more flexibility in how you manage build configuration"
+          "Maven and Gradle plugins can now load configuration from TOML files, standardizing configuration format across your CI/CD pipelines"
         ]
       },
       {
@@ -83,25 +53,8 @@
         "date": "October 30, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "The check report now warns when drifted objects will also be changed by your deployment, helping you understand the full scope of changes",
-          "SQL Server drift incorporate migrations now include object existence checks, so they can safely run against databases that already contain the drifted objects"
-        ]
-      },
-      {
-        "version": "9.11.0",
-        "date": "October 29, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "The manual deployment page can now check the target database for drift before deploying, with options to review, incorporate, filter out, revert, or ignore drifted objects"
-        ]
-      },
-      {
-        "version": "9.10.10",
-        "date": "October 26, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Snowflake advanced capabilities support is now generally available, enabling you to use Snowflake-specific features in your migrations",
-          "Databricks advanced capabilities support is now generally available, letting you leverage Databricks-specific features in your deployments"
+          "Check reports now warn when drifted objects will also be changed by your pending migrations, preventing accidental overwrites of manual changes",
+          "Handle more than 1000 migrations from S3 buckets, enabling large-scale migration management from cloud storage"
         ]
       },
       {
@@ -109,17 +62,9 @@
         "date": "October 21, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Code review profiles can now exclude individual regex rules by rule code, giving you more granular control over which checks apply to your projects",
-          "Code review reports now show the specific line that has a violation, making it faster to find and fix issues",
-          "PostgreSQL session role changes made in afterConnect callbacks now persist into migrations, matching the behavior of initSql"
-        ]
-      },
-      {
-        "version": "9.10.8",
-        "date": "October 20, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Schema model history now shows recent commits across the whole schema model and can be filtered to individual objects, making it easier to track changes"
+          "Exclude individual code review rules by rule code from profiles, giving you fine-grained control over which violations matter for your projects",
+          "Code review reports now show the exact line with a violation, making it faster for developers to find and fix issues",
+          "PostgreSQL session role changes from callbacks now persist into migrations, matching the behavior of initialization SQL for consistent deployments"
         ]
       },
       {
@@ -127,23 +72,8 @@
         "date": "October 15, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Databricks and Redshift connections no longer modify or fail when JDBC properties are immutable, improving reliability with these platforms"
-        ]
-      },
-      {
-        "version": "9.10.7",
-        "date": "October 14, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Object level history is now generally available, letting you track changes to individual database objects across your project history"
-        ]
-      },
-      {
-        "version": "9.10.6",
-        "date": "October 14, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Databricks Lakehouse connections can now sign in interactively through the browser using OAuth, eliminating the need to store credentials"
+          "Databricks and Redshift connections no longer modify your JDBC properties, preventing configuration conflicts and failures with immutable property sets",
+          "New property resolver for Databricks generates a token cache passphrase, enabling secure interactive sign-in without stored credentials"
         ]
       },
       {
@@ -151,23 +81,8 @@
         "date": "October 8, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Plugin parameters like undoSqlMigrationPrefix and check.buildEnvironment can now be set per environment in TOML, giving you environment-specific configuration control"
-        ]
-      },
-      {
-        "version": "9.10.4",
-        "date": "October 6, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "A new preview Oracle option preserves the case of schema names in deployment scripts, ensuring your deployments maintain the exact schema naming you configured"
-        ]
-      },
-      {
-        "version": "9.10.3",
-        "date": "October 1, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Log files older than a month are now automatically deleted on startup, with configurable retention periods, keeping your system clean without manual maintenance"
+          "Per-environment plugin parameters let you customize settings like undo script prefixes for each environment, eliminating repetitive configuration",
+          "New Lakebase property resolver allows Flyway to connect to Databricks Lakebase using interactive sign-in without storing any credentials"
         ]
       },
       {
@@ -175,18 +90,8 @@
         "date": "October 1, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Oracle comparisons now support a new preserveIdentifierCase option in preview, keeping schema names in deployment scripts exactly as Oracle stores them",
-          "Flyway Report has been completely rewritten with a new implementation and is now enabled by default, with an option to revert to the legacy version if needed"
-        ]
-      },
-      {
-        "version": "9.10.2",
-        "date": "September 29, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "You can now configure publishing to Flyway Insights directly from project settings, centralizing your deployment visibility configuration",
-          "AI-generated migration descriptions are now shorter (maximum 50 characters), preventing Windows path-too-long errors with lengthy migration files",
-          "A search bar on the code review settings page helps you quickly find and configure the policies you need"
+          "Oracle comparisons now support preserving identifier case in deployment scripts, maintaining your database's capitalization conventions through deployments",
+          "New Flyway Report implementation is now enabled by default, delivering improved report layouts and functionality across all reports"
         ]
       },
       {
@@ -194,15 +99,8 @@
         "date": "September 24, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Snowflake snapshot history is now supported, enabling you to compare schemas over time and perform safer rollbacks"
-        ]
-      },
-      {
-        "version": "9.8.4",
-        "date": "September 14, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Snowflake Postgres is now supported as a distinct database type, letting you work with Snowflake's PostgreSQL-compatible databases"
+          "Flyway now identifies itself as 'Redgate_Flyway' to databases, making it easy to track Flyway operations in database logs and audit trails",
+          "Snapshot history is now available for Snowflake, enabling you to track schema changes over time and perform point-in-time analysis"
         ]
       },
       {
@@ -210,15 +108,8 @@
         "date": "September 15, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Flyway MCP now includes a new Test Migrate tool that runs pending migration scripts against your shadow database before deployment"
-        ]
-      },
-      {
-        "version": "9.9.0",
-        "date": "September 15, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Snowflake advanced capabilities support is now available in public preview, enabling you to use Snowflake-specific features in your projects"
+          "Test Migrate tool in Flyway MCP runs pending migrations against your shadow database before deployment, catching issues early in the CI/CD pipeline",
+          "Three-sided diff in Flyway MCP compares your schema model, development database, and target database simultaneously, revealing all schema discrepancies"
         ]
       },
       {
@@ -226,24 +117,9 @@
         "date": "September 10, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Dry run reports now include a deployment overview table, making it easier to review what will be deployed before running migrations",
-          "Code analysis profiles can now exclude named sets of rules, so you can analyze your schema model without violations from rules that don't apply to it"
-        ]
-      },
-      {
-        "version": "9.8.3",
-        "date": "September 9, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Object level history is now enabled by default as a preview feature on Enterprise edition, letting you track changes to individual database objects"
-        ]
-      },
-      {
-        "version": "9.8.2",
-        "date": "September 8, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "The Deploy screen now shows a connection error instead of a misleading 'no migrations found' message when migrations fail to load, making troubleshooting faster"
+          "Deployment overview table in dry run reports gives you a clear summary of what will be deployed before it happens, improving confidence in deployments",
+          "Code analysis profiles now exclude entire rule groups and built-in schema model profile, eliminating false positives when analyzing generated schemas",
+          "Deploy command now publishes deployments to Flyway Pipelines when enabled, completing your visibility into all database changes across environments"
         ]
       },
       {
@@ -251,23 +127,7 @@
         "date": "September 3, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Flyway debug logs now show the final configuration parameters and where each value originated, making it easier to troubleshoot configuration issues"
-        ]
-      },
-      {
-        "version": "9.8.1",
-        "date": "September 3, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Comparison filters can now be configured for Databricks Lakebase projects using the same intuitive filter editor as PostgreSQL"
-        ]
-      },
-      {
-        "version": "9.8.0",
-        "date": "August 27, 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Deploying migrations now saves a snapshot by default, automatically enabling drift analysis and rollback capabilities without additional configuration"
+          "Debug logs now show final configuration parameters and their origins, making it easy to troubleshoot configuration issues and verify settings"
         ]
       },
       {
@@ -275,55 +135,210 @@
         "date": "August 26, 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Flyway now automatically uses your operating system's proxy settings, improving network connectivity in proxied environments without manual configuration"
+          "Flyway automatically uses your operating system's proxy settings, eliminating manual proxy configuration for teams behind corporate firewalls",
+          "Snowflake parser now supports AGENT IF EXISTS clause, enabling migration of modern Snowflake features and agent configurations"
+        ]
+      },
+      {
+        "version": "9.12.5",
+        "date": "December 10, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Oracle projects no longer show duplicate warnings for dropped tables, reducing noise in code review and comparison results"
+        ]
+      },
+      {
+        "version": "9.12.4",
+        "date": "December 8, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Database type selector on new project page now highlights SQL Server, Fabric SQL Database, Oracle, and PostgreSQL first, speeding up project creation for most users"
+        ]
+      },
+      {
+        "version": "9.12.2",
+        "date": "December 3, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Flyway Insights publishing now uses your Flyway Desktop sign-in directly, eliminating the need to store email and personal access tokens in configuration files"
+        ]
+      },
+      {
+        "version": "9.12.0",
+        "date": "November 30, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Fabric SQL Database support is now publicly available in preview, enabling Flyway management of Microsoft's new unified data warehouse",
+          "SQL Server connections can now use Microsoft Entra ID Default authentication with existing cloud sign-ins, eliminating tenant and client ID configuration"
+        ]
+      },
+      {
+        "version": "9.11.7",
+        "date": "November 24, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Development environment schemas are now saved to configuration, ensuring the Flyway CLI compares schemas correctly when names don't match your defaults",
+          "Automated deployment scripts now execute migrations in parallel across environments as intended, and stop at the first failure to prevent cascading errors"
+        ]
+      },
+      {
+        "version": "9.11.4",
+        "date": "November 9, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Automated deployment no longer requires a Git repository, letting you generate deployment workflows for any project regardless of version control setup"
+        ]
+      },
+      {
+        "version": "9.11.0",
+        "date": "October 29, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Manual deployment page now checks target databases for drift before deploying, with options to review, incorporate, filter, revert or ignore drifted objects"
+        ]
+      },
+      {
+        "version": "9.10.10",
+        "date": "October 26, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Snowflake advanced capabilities support is now production-ready and fully supported without preview warnings",
+          "Databricks advanced capabilities support is now production-ready and fully supported without preview warnings"
+        ]
+      },
+      {
+        "version": "9.10.8",
+        "date": "October 20, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Schema model history in preview now shows recent commits across your entire schema and can be filtered to individual objects, making it easy to track who changed what",
+          "Snowflake connection dialog now has dedicated fields for server, warehouse, database, role and authentication, simplifying Snowflake setup"
+        ]
+      },
+      {
+        "version": "9.10.7",
+        "date": "October 14, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Object level history is now fully supported and no longer in preview, enabling complete audit trails for database schema changes"
+        ]
+      },
+      {
+        "version": "9.10.6",
+        "date": "October 14, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Databricks Lakehouse connections now support OAuth interactive sign-in through the browser, eliminating the need to store credentials locally"
+        ]
+      },
+      {
+        "version": "9.10.0",
+        "date": "October 6, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Deploying now automatically saves a snapshot by default, enabling drift analysis and rollback capabilities without additional configuration"
+        ]
+      },
+      {
+        "version": "9.9.1",
+        "date": "September 17, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Object level history now includes AI-powered explanations of what each commit changed, helping teams understand schema evolution at a glance"
+        ]
+      },
+      {
+        "version": "9.9.0",
+        "date": "September 15, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Snowflake advanced capabilities support is now available in public preview, enabling use of Snowflake's latest features",
+          "Deploy tab now automatically reloads migrations after you add or run migrations elsewhere in the project, keeping your deployment view current"
+        ]
+      },
+      {
+        "version": "9.8.4",
+        "date": "September 14, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Snowflake Postgres is now recognized as a distinct database type, enabling full support for Snowflake's PostgreSQL-compatible interface"
+        ]
+      },
+      {
+        "version": "9.8.3",
+        "date": "September 9, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Object level history is now enabled by default for Enterprise edition as a preview feature, giving you immediate access to detailed change tracking",
+          "Schema model page now alerts you when upstream changes are available in version control and checks automatically in the background"
+        ]
+      },
+      {
+        "version": "9.8.1",
+        "date": "September 3, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Comparison filters are now available for Databricks Lakebase projects, using the same filter editor as PostgreSQL for consistent configuration"
+        ]
+      },
+      {
+        "version": "9.10.2",
+        "date": "September 29, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Flyway Insights publishing can now be configured directly from project settings, eliminating the need to manually edit configuration files",
+          "AI-generated migration descriptions are now shorter at 50 characters maximum, preventing Windows path-too-long errors with descriptive migration names",
+          "Code review settings page now includes a search bar, making it easy to find and configure specific policies in large rule sets"
+        ]
+      },
+      {
+        "version": "9.8.0",
+        "date": "August 27, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Deploying to a non-empty target database now offers to baseline it automatically instead of failing, streamlining adoption of Flyway on existing databases",
+          "Guided setup is now offered whenever the schema model is empty, helping teams get started faster"
+        ]
+      },
+      {
+        "version": "9.7.2",
+        "date": "August 21, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Review drawer after manual deployment now shows a dedicated summary of changes deployed, replacing less prominent success messages"
+        ]
+      },
+      {
+        "version": "9.7.1",
+        "date": "August 19, 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Provisioners now include links to documentation in the connection dialog, making it easier to learn about Docker, Snapshot and Backup options"
         ]
       }
     ]
   },
   "de": {
-    "fetched_at": "2026-12-13",
-    "summary": "Aktuelle Versionen bringen leistungsstarke neue Funktionen für Datenbankmanagement und Deployment-Automatisierung. <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">Fabric SQL Database-Unterstützung ist jetzt verfügbar</a>, um Ihre Cloud-Plattform-Optionen zu erweitern, während <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">manuelle Deployments vor dem Deployment auf Drift prüfen können</a>, um Teams dabei zu helfen, nicht nachverfolgteÄnderungen zu erkennen, bevor sie Probleme verursachen. Für Automatisierungsteams <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">benötigt automatisiertes Deployment nicht mehr Git</a>, um die Generierung von Deployment-Skripten für jedes Projekt zu erleichtern, und <a href=\"https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html\">Snowflake unterstützt jetzt Snapshot-History</a> für bessere Rollback- und Audit-Funktionen. Verbesserungen der erweiterten Authentifizierung umfassen <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">interaktive Browser-Anmeldung für Databricks</a> und vereinfachte Microsoft Entra ID-Einrichtung, während <a href=\"https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html\">die Veröffentlichung von Ergebnissen zu Flyway Insights jetzt mit nativen Konnektoren funktioniert</a>, um Ihnen bessere Einblicke in Ihre Deployments über alle Datenbanktypen hinweg zu geben.",
+    "fetched_at": "2026-12-20",
+    "summary": "Aktuelle Flyway-Versionen bieten leistungsstarke neue Funktionen für die Verwaltung von Datenbankänderungen im großen Maßstab. <a href=\"https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html\">Umgebungsgruppen</a> ermöglichen es Ihnen, Befehle gleichzeitig gegen mehrere Datenbanken auszuführen, während <a href=\"https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html\">KI-gestützte Risikobewertung</a> Teams hilft, die Migrationsauswirkungen vor der Bereitstellung zu bewerten. <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">Fabric SQL Database-Unterstützung</a> und <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">interaktive Anmeldung bei Databricks</a> erweitern die Datenbankkompatibilität, während <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">Drift-Erkennung bei manuellen Bereitstellungen</a> verhindert, dass nicht nachverfølgte Schemaänderungen in die Produktion gelangen. Desktop-Verbesserungen umfassen <a href=\"https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html\">automatisierte Bereitstellung ohne Git</a> und vereinfachte Flyway Insights-Integration, was Compliance und Transparenz für Teams jeder Größe erleichtert.",
     "items": [
+      {
+        "version": "13.15.0",
+        "date": "16. Dezember 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
+        "highlights": [
+          "Führen Sie jeden Flyway-Befehl gleichzeitig gegen mehrere Umgebungen in einer Gruppe aus und verkürzen Sie die Bereitstellungszeit für Multi-Umgebungs-Strategien",
+          "Nutzen Sie KI, um das Risiko Ihrer ausstehenden Migrationen vor der Bereitstellung zu bewerten, mit detaillierter Auswirkungsanalyse auf Basis Ihrer tatsächlichen Datenbankstruktur",
+          "Erhalten Sie einen einzigen kombinierten Bericht, der zeigt, welche Schemaänderungen und Migrationen über Ihre Umgebungsgruppen hinweg gemeinsam sind, damit Sie Inkonsistenzen leicht erkennen können",
+          "Cassandra Native Connectors-Modus wird jetzt vollständig unterstützt, ohne Vorschauwarnung, und ermöglicht schnellere Verbindungen zu Cassandra-Datenbanken"
+        ]
+      },
       {
         "version": "13.14.0",
         "date": "10. Dezember 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Flyway Insights zeichnet jetzt Reparatur- und Rückgängig-Ergebnisse auf, wenn Sie die Ergebnis-Veröffentlichung aktivieren, und gibt Ihnen vollständige Transparenz über alle Deployment-Aktionen"
-        ]
-      },
-      {
-        "version": "9.12.3",
-        "date": "4. Dezember 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Die Microsoft Entra ID-Authentifizierungs-Einrichtung enthält jetzt hilfreiche Anleitung und Links zur Konfigurationsdokumentation, um Einrichtungszeit und Fehler zu reduzieren"
-        ]
-      },
-      {
-        "version": "9.12.2",
-        "date": "3. Dezember 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Die Veröffentlichung von Ergebnissen zu Flyway Insights nutzt jetzt Ihre Flyway Desktop-Anmeldung automatisch, um die Notwendigkeit der manuellen Konfiguration von E-Mail und persönlichen Zugriffstoken zu beseitigen"
-        ]
-      },
-      {
-        "version": "9.12.0",
-        "date": "30. November 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Fabric SQL Database-Unterstützung ist jetzt in der öffentlichen Vorschau verfügbar und erweitert Ihre Cloud-Plattform-Optionen",
-          "SQL Server-Verbindungen können jetzt Azure Active Directory Default-Authentifizierung verwenden, um sich mit vorhandenen Anmeldedaten wie denen von az login anzumelden, ohne Tenant-ID oder Client-ID zu benötigen"
-        ]
-      },
-      {
-        "version": "9.11.7",
-        "date": "24. November 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Automatisierte Deployment-Skripte stellen jetzt wie konfiguriert parallel in Umgebungen bereit und beschleunigen Multi-Umgebungs-Deployments",
-          "Bash- und PowerShell-Deployment-Skripte stoppen jetzt beim ersten fehlgeschlagenen Befehl, um kaskadierte Fehler durch unvollständige Deployments zu verhindern"
+          "Flyway Insights verfolgt jetzt Reparatur- und Rückgängigmachungsvorgänge und gibt Ihnen vollständige Transparenz über alle Datenbankänderungen in Ihrer Organisation"
         ]
       },
       {
@@ -331,7 +346,7 @@
         "date": "19. November 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Das Flyway Gradle-Plugin läuft jetzt auf Java 17 und später, wodurch die Anforderung für Java 25 entfernt wird und die Kompatibilität mit Ihrer bestehenden Build-Infrastruktur verbessert wird"
+          "Gradle-Plugin funktioniert jetzt auf Java 17 und späteren Versionen und beseitigt Kompatibilitätsprobleme mit modernen Entwicklungsumgebungen"
         ]
       },
       {
@@ -339,16 +354,9 @@
         "date": "12. November 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Sie können jetzt Offline-Lizenz-Genehmigungen direkt als Parameter bereitstellen, um mehr Flexibilität bei der Verwaltung der Offline-Lizenzierung zu erhalten",
-          "Der Lizenzstatus zeigt jetzt an, wann er zuletzt überprüft wurde, mit Zeitzoneninformationen, damit Sie die Aktualität Ihrer Lizenzvalidierung verstehen"
-        ]
-      },
-      {
-        "version": "9.11.4",
-        "date": "9. November 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Automatisiertes Deployment benötigt kein Git-Repository mehr, um GitHub Actions-Workflows, Bash-Skripte und PowerShell-Skripte für jedes Projekt zu generieren"
+          "Stellen Sie Offline-Lizenzen direkt als Parameter bereit und vereinfachen Sie luftgestützte Bereitstellungen mit weniger Konfigurationsschritten",
+          "Docker-Provisioner-Modus ist jetzt produktionsreif und nicht mehr als Vorschau gekennzeichnet, unterstützt vollständig containerisierte Datenbankumgebungen",
+          "Migrieren und Bereitstellen von Ergebnissen werden jetzt bei Verwendung nativer Konnektoren in Flyway Insights veröffentlicht und gewährleisten Transparenz über alle Verbindungstypen"
         ]
       },
       {
@@ -356,7 +364,7 @@
         "date": "5. November 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Maven- und Gradle-Plugins können jetzt TOML-Konfigurationsdateien laden und geben Ihnen mehr Flexibilität bei der Verwaltung der Build-Konfiguration"
+          "Maven- und Gradle-Plugins können jetzt Konfigurationen aus TOML-Dateien laden und standardisieren das Konfigurationsformat über Ihre CI/CD-Pipelines"
         ]
       },
       {
@@ -364,25 +372,8 @@
         "date": "30. Oktober 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Der Check-Report warnt jetzt, wenn driftete Objekte auch durch Ihr Deployment geändert werden, um Ihnen den vollständigen Umfang der Änderungen zu zeigen",
-          "SQL Server-Drift-Incorporate-Migrationen enthalten jetzt Objekt-Existenz-Prüfungen, damit sie sicher gegen Datenbanken ausgeführt werden können, die bereits die drifteten Objekte enthalten"
-        ]
-      },
-      {
-        "version": "9.11.0",
-        "date": "29. Oktober 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Die manuelle Deployment-Seite kann jetzt die Zieldatenbank vor dem Deployment auf Drift überprüfen, mit Optionen zum Überprüfen, Einbeziehen, Filtern, Rückgängigmachen oder Ignorieren von drifteten Objekten"
-        ]
-      },
-      {
-        "version": "9.10.10",
-        "date": "26. Oktober 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Snowflake-Unterstützung für erweiterte Funktionen ist jetzt allgemein verfügbar und ermöglicht es Ihnen, Snowflake-spezifische Funktionen in Ihren Migrationen zu verwenden",
-          "Databricks-Unterstützung für erweiterte Funktionen ist jetzt allgemein verfügbar und ermöglicht es Ihnen, Databricks-spezifische Funktionen in Ihren Deployments zu nutzen"
+          "Prüfberichte warnen jetzt, wenn driftete Objekte auch durch Ihre ausstehenden Migrationen geändert werden, um versehentliche Überschreibungen manueller Änderungen zu verhindern",
+          "Verarbeiten Sie mehr als 1000 Migrationen aus S3-Buckets und ermöglichen Sie großskalige Migrationsverwaltung aus Cloud-Speicher"
         ]
       },
       {
@@ -390,17 +381,9 @@
         "date": "21. Oktober 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Code-Review-Profile können jetzt einzelne Regex-Regeln nach Regelcode ausschließen, um Ihnen granulare Kontrolle darüber zu geben, welche Prüfungen für Ihre Projekte gelten",
-          "Code-Review-Reports zeigen jetzt die spezifische Zeile an, die eine Verletzung hat, um schneller Probleme zu finden und zu beheben",
-          "PostgreSQL-Sitzungsrollenänderungen, die in afterConnect-Callbacks vorgenommen werden, bleiben jetzt in Migrationen erhalten und entsprechen dem Verhalten von initSql"
-        ]
-      },
-      {
-        "version": "9.10.8",
-        "date": "20. Oktober 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Der Schemamodell-Verlauf zeigt jetzt aktuelle Commits über das gesamte Schemamodell und kann nach einzelnen Objekten gefiltert werden, um Änderungen einfacher nachzuverfolgen"
+          "Schließen Sie einzelne Code-Review-Regeln anhand des Regelcodes aus Profilen aus und erhalten Sie präzise Kontrolle darüber, welche Verstöße für Ihre Projekte relevant sind",
+          "Code-Review-Berichte zeigen jetzt die genaue Zeile mit einem Verstoß an, damit Entwickler Probleme schneller finden und beheben können",
+          "PostgreSQL-Sitzungsrollenänderungen aus Callbacks persistieren jetzt in Migrationen und entsprechen dem Verhalten von Initialisierungs-SQL für konsistente Bereitstellungen"
         ]
       },
       {
@@ -408,23 +391,8 @@
         "date": "15. Oktober 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Databricks- und Redshift-Verbindungen ändern oder schlagen nicht mehr fehl, wenn JDBC-Eigenschaften unveränderlich sind, um die Zuverlässigkeit mit diesen Plattformen zu verbessern"
-        ]
-      },
-      {
-        "version": "9.10.7",
-        "date": "14. Oktober 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Der Objekt-Level-Verlauf ist jetzt allgemein verfügbar und ermöglicht es Ihnen, Änderungen an einzelnen Datenbankobjekten über Ihren Projektverlauf hinweg nachzuverfolgen"
-        ]
-      },
-      {
-        "version": "9.10.6",
-        "date": "14. Oktober 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Databricks Lakehouse-Verbindungen können sich jetzt interaktiv über den Browser mit OAuth anmelden und benötigen nicht mehr die Speicherung von Anmeldedaten"
+          "Databricks- und Redshift-Verbindungen ändern Ihre JDBC-Eigenschaften nicht mehr und verhindern so Konfigurationskonflikte und Ausfälle bei unveränderlichen Eigenschaftssätzen",
+          "Neuer Property Resolver für Databricks generiert eine Token-Cache-Passphrase und ermöglicht sichere interaktive Anmeldung ohne gespeicherte Anmeldeinformationen"
         ]
       },
       {
@@ -432,23 +400,8 @@
         "date": "8. Oktober 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Plugin-Parameter wie undoSqlMigrationPrefix und check.buildEnvironment können jetzt pro Umgebung in TOML festgelegt werden, um Ihnen umgebungsspezifische Konfigurationskontrolle zu geben"
-        ]
-      },
-      {
-        "version": "9.10.4",
-        "date": "6. Oktober 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Eine neue Oracle-Vorschau-Option behält die Groß-/Kleinschreibung von Schemanamen in Deployment-Skripten bei und stellt sicher, dass Ihre Deployments die genaue Schemanamengebung beibehalten, die Sie konfiguriert haben"
-        ]
-      },
-      {
-        "version": "9.10.3",
-        "date": "1. Oktober 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Protokolldateien, die älter als einen Monat sind, werden beim Start automatisch gelöscht, mit konfigurierbaren Aufbewahrungszeiträumen, um Ihr System ohne manuelle Wartung sauber zu halten"
+          "Plugin-Parameter pro Umgebung ermöglichen es Ihnen, Einstellungen wie Rückgängigmachungs-Skript-Präfixe für jede Umgebung anzupassen und wiederholte Konfigurationen zu eliminieren",
+          "Neuer Lakebase Property Resolver ermöglicht Flyway die Verbindung mit Databricks Lakebase durch interaktive Anmeldung ohne Speicherung von Anmeldeinformationen"
         ]
       },
       {
@@ -456,18 +409,8 @@
         "date": "1. Oktober 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Oracle-Vergleiche unterstützen jetzt eine neue preserveIdentifierCase-Option in der Vorschau, um Schemanamen in Deployment-Skripten genau so zu halten, wie sie Oracle speichert",
-          "Flyway Report wurde komplett mit einer neuen Implementierung umgeschrieben und ist jetzt standardmäßig aktiviert, mit einer Option, bei Bedarf zur Legacy-Version zurückzukehren"
-        ]
-      },
-      {
-        "version": "9.10.2",
-        "date": "29. September 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Sie können jetzt die Veröffentlichung zu Flyway Insights direkt aus den Projekteinstellungen konfigurieren und Ihre Deployment-Transparenz-Konfiguration zentralisieren",
-          "KI-generierte Migrationsbeschreibungen sind jetzt kürzer (maximal 50 Zeichen), um Fehler des Windows-Pfads zu lange bei langen Migrationsdateien zu verhindern",
-          "Eine Suchleiste auf der Code-Review-Einstellungsseite hilft Ihnen, die benötigten Richtlinien schnell zu finden und zu konfigurieren"
+          "Oracle-Vergleiche unterstützen jetzt die Beibehaltung der Bezeichnungsschreibweise in Bereitstellungsskripten und bewahren die Kapitalisierungskonventionen Ihrer Datenbank durch Bereitstellungen",
+          "Die neue Flyway-Report-Implementierung ist jetzt standardmäßig aktiviert und bietet verbesserte Report-Layouts und Funktionalität für alle Reports"
         ]
       },
       {
@@ -475,15 +418,8 @@
         "date": "24. September 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Snowflake Snapshot History wird jetzt unterstützt und ermöglicht es Ihnen, Schemas zeitlich zu vergleichen und sicherere Rollbacks durchzuführen"
-        ]
-      },
-      {
-        "version": "9.8.4",
-        "date": "14. September 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Snowflake Postgres wird jetzt als eigenständiger Datenbanktyp unterstützt, um mit Snowflake-PostgreSQL-kompatiblen Datenbanken zu arbeiten"
+          "Flyway identifiziert sich jetzt gegenüber Datenbanken als 'Redgate_Flyway', was es leicht macht, Flyway-Vorgänge in Datenbankprotokollen und Audit-Trails nachzuverfolgen",
+          "Snapshot-Historie ist jetzt für Snowflake verfügbar und ermöglicht es Ihnen, Schemaänderungen im Laufe der Zeit zu verfolgen und zeitgestützte Analysen durchzuführen"
         ]
       },
       {
@@ -491,15 +427,8 @@
         "date": "15. September 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Flyway MCP enthält jetzt ein neues Test Migrate-Tool, das ausstehende Migrationsskripte vor dem Deployment gegen Ihre Shadow-Datenbank ausführt"
-        ]
-      },
-      {
-        "version": "9.9.0",
-        "date": "15. September 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Snowflake-Unterstützung für erweiterte Funktionen ist jetzt in der öffentlichen Vorschau verfügbar und ermöglicht es Ihnen, Snowflake-spezifische Funktionen in Ihren Projekten zu nutzen"
+          "Test Migrate-Tool in Flyway MCP führt ausstehende Migrationen gegen Ihre Shadow-Datenbank vor der Bereitstellung aus und fängt Probleme früh in der CI/CD-Pipeline ab",
+          "Dreiseitiger Diff in Flyway MCP vergleicht gleichzeitig Ihr Schema-Modell, Entwicklungsdatenbank und Zieldatenbank und offenbart alle Schema-Diskrepanzen"
         ]
       },
       {
@@ -507,24 +436,9 @@
         "date": "10. September 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Dry Run-Reports enthalten jetzt eine Deployment-Übersichtstabelle, um einen einfacheren Überblick über das zu deployende System vor der Ausführung von Migrationen zu erhalten",
-          "Code-Analyse-Profile können jetzt benannte Regelsätze ausschließen, um Ihr Schemamodell zu analysieren, ohne Verstöße gegen Regeln zu erhalten, die nicht darauf zutreffen"
-        ]
-      },
-      {
-        "version": "9.8.3",
-        "date": "9. September 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Der Objekt-Level-Verlauf ist jetzt standardmäßig als Vorschau-Feature in der Enterprise-Edition aktiviert und ermöglicht es Ihnen, Änderungen an einzelnen Datenbankobjekten nachzuverfolgen"
-        ]
-      },
-      {
-        "version": "9.8.2",
-        "date": "8. September 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Der Deploy-Bildschirm zeigt jetzt eine Verbindungsfehlermeldung anstelle einer irreführenden 'keine Migrationen gefunden'-Nachricht an, wenn Migrationen nicht geladen werden können, um Troubleshooting schneller durchzuführen"
+          "Bereitstellungsübersichtstabelle in Dry-Run-Berichten gibt Ihnen eine klare Zusammenfassung dessen, was bereitgestellt wird, bevor es geschieht, und verbessert das Vertrauen in Bereitstellungen",
+          "Code-Analysisprofile schließen jetzt ganze Regelgruppen und das integrierte Schema-Modell-Profil aus und eliminieren falsch positive Ergebnisse bei der Analyse generierter Schemas",
+          "Der Deploy-Befehl veröffentlicht jetzt Bereitstellungen in Flyway Pipelines, wenn diese aktiviert sind, und vervollständigt Ihre Transparenz über alle Datenbankänderungen über Umgebungen hinweg"
         ]
       },
       {
@@ -532,23 +446,7 @@
         "date": "3. September 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Flyway-Debug-Protokolle zeigen jetzt die endgültigen Konfigurationsparameter und deren Herkunft an, um Konfigurationsprobleme leichter beheben zu können"
-        ]
-      },
-      {
-        "version": "9.8.1",
-        "date": "3. September 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Vergleichsfilter können jetzt für Databricks Lakebase-Projekte mit dem gleichen intuitiven Filter-Editor wie PostgreSQL konfiguriert werden"
-        ]
-      },
-      {
-        "version": "9.8.0",
-        "date": "27. August 2026",
-        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
-        "highlights": [
-          "Die Bereitstellung von Migrationen speichert jetzt standardmäßig einen Snapshot und aktiviert automatisch Drift-Analyse- und Rollback-Funktionen ohne zusätzliche Konfiguration"
+          "Debug-Protokolle zeigen jetzt endgültige Konfigurationsparameter und ihre Ursprünge an, was das Troubleshooting von Konfigurationsproblemen und die Überprüfung von Einstellungen erleichtert"
         ]
       },
       {
@@ -556,7 +454,185 @@
         "date": "26. August 2026",
         "docs_url": "https://documentation.red-gate.com/fd/release-notes-for-flyway-engine-179732572.html",
         "highlights": [
-          "Flyway verwendet jetzt automatisch die Proxy-Einstellungen Ihres Betriebssystems, um die Netzwerkverbindung in Proxy-Umgebungen ohne manuelle Konfiguration zu verbessern"
+          "Flyway verwendet automatisch die Proxy-Einstellungen Ihres Betriebssystems und eliminiert die manuelle Proxy-Konfiguration für Teams hinter Unternehmens-Firewalls",
+          "Snowflake-Parser unterstützt jetzt die AGENT IF EXISTS-Klausel und ermöglicht die Migration moderner Snowflake-Features und Agent-Konfigurationen"
+        ]
+      },
+      {
+        "version": "9.12.5",
+        "date": "10. Dezember 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Oracle-Projekte zeigen nicht mehr doppelte Warnungen für gelöschte Tabellen und reduzieren damit Rauschen in Code-Review- und Vergleichsergebnissen"
+        ]
+      },
+      {
+        "version": "9.12.4",
+        "date": "8. Dezember 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Der Datenbank-Typ-Selector auf der neuen Projektseite hebt jetzt SQL Server, Fabric SQL Database, Oracle und PostgreSQL hervor und beschleunigt die Projekterstellung für die meisten Benutzer"
+        ]
+      },
+      {
+        "version": "9.12.2",
+        "date": "3. Dezember 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Flyway Insights-Veröffentlichung nutzt jetzt direkt Ihre Flyway Desktop-Anmeldung und eliminiert die Notwendigkeit, E-Mail und persönliche Zugriffstokens in Konfigurationsdateien zu speichern"
+        ]
+      },
+      {
+        "version": "9.12.0",
+        "date": "30. November 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Fabric SQL Database-Unterstützung ist jetzt öffentlich in der Vorschau verfügbar und ermöglicht Flyway-Verwaltung von Microsofts neuem einheitlichen Data Warehouse",
+          "SQL Server-Verbindungen können jetzt die Standard-Authentifizierung von Microsoft Entra ID mit vorhandenen Cloud-Anmeldungen verwenden und eliminieren damit die Konfiguration von Mandanten- und Client-ID"
+        ]
+      },
+      {
+        "version": "9.11.7",
+        "date": "24. November 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Entwicklungsumgebungs-Schemas werden jetzt in der Konfiguration gespeichert, um sicherzustellen, dass die Flyway CLI Schemas korrekt vergleicht, wenn Namen nicht Ihren Standardeinstellungen entsprechen",
+          "Automatisierte Bereitstellungsskripte führen jetzt Migrationen wie beabsichtigt parallel über Umgebungen aus und stoppen beim ersten Fehler, um kaskadierte Ausfälle zu verhindern"
+        ]
+      },
+      {
+        "version": "9.11.4",
+        "date": "9. November 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Automatisierte Bereitstellung erfordert kein Git-Repository mehr und ermöglicht es Ihnen, Bereitstellungs-Workflows für jedes Projekt unabhängig von der Versionskontrolleinrichtung zu generieren"
+        ]
+      },
+      {
+        "version": "9.11.0",
+        "date": "29. Oktober 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Die Seite für manuelle Bereitstellung prüft jetzt Zieldatenbanken auf Drift vor der Bereitstellung, mit Optionen zum Überprüfen, Einbeziehen, Filtern, Rückgängigmachen oder Ignorieren drifteter Objekte"
+        ]
+      },
+      {
+        "version": "9.10.10",
+        "date": "26. Oktober 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Snowflake Advanced Capabilities-Unterstützung ist jetzt produktionsreif und vollständig unterstützt, ohne Vorschauwarnung",
+          "Databricks Advanced Capabilities-Unterstützung ist jetzt produktionsreif und vollständig unterstützt, ohne Vorschauwarnung"
+        ]
+      },
+      {
+        "version": "9.10.8",
+        "date": "20. Oktober 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Schema-Modell-Historie in der Vorschau zeigt jetzt aktuelle Commits über Ihr gesamtes Schema und kann auf einzelne Objekte gefiltert werden, was es einfach macht nachzuverfølgen, wer was geändert hat",
+          "Snowflake-Verbindungsdialog hat jetzt dedizierte Felder für Server, Warehouse, Datenbank, Rolle und Authentifizierung und vereinfacht damit die Snowflake-Einrichtung"
+        ]
+      },
+      {
+        "version": "9.10.7",
+        "date": "14. Oktober 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Objektebenen-Historie wird jetzt vollständig unterstützt und ist nicht mehr in der Vorschau, was vollständige Audit-Trails für Änderungen am Datenbankschema ermöglicht"
+        ]
+      },
+      {
+        "version": "9.10.6",
+        "date": "14. Oktober 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Databricks Lakehouse-Verbindungen unterstützen jetzt interaktive OAuth-Anmeldung über den Browser und eliminieren damit die Notwendigkeit, Anmeldeinformationen lokal zu speichern"
+        ]
+      },
+      {
+        "version": "9.10.0",
+        "date": "6. Oktober 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Beim Bereitstellen wird jetzt automatisch standardmäßig ein Snapshot gespeichert, was Drift-Analyse und Rollback-Funktionen ohne zusätzliche Konfiguration ermöglicht"
+        ]
+      },
+      {
+        "version": "9.9.1",
+        "date": "17. September 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Objektebenen-Historie enthält jetzt KI-gestützte Erklärungen darüber, was jedes Commit geändert hat, und hilft Teams, die Schema-Entwicklung auf einen Blick zu verstehen"
+        ]
+      },
+      {
+        "version": "9.9.0",
+        "date": "15. September 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Snowflake Advanced Capabilities-Unterstützung ist jetzt in der öffentlichen Vorschau verfügbar und ermöglicht die Verwendung der neuesten Snowflake-Funktionen",
+          "Deploy-Tab wird jetzt automatisch neu geladen mit Migrationen, nachdem Sie diese an anderer Stelle im Projekt hinzugefügt oder ausgeführt haben, damit Ihre Bereitstellungsansicht aktuell bleibt"
+        ]
+      },
+      {
+        "version": "9.8.4",
+        "date": "14. September 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Snowflake Postgres wird jetzt als eigenständiger Datenbanktyp erkannt und ermöglicht volle Unterstützung für die PostgreSQL-kompatible Schnittstelle von Snowflake"
+        ]
+      },
+      {
+        "version": "9.8.3",
+        "date": "9. September 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Objektebenen-Historie ist jetzt standardmäßig für die Enterprise-Edition als Vorschaufunktion aktiviert und gibt Ihnen sofortigen Zugriff auf detaillierte Änderungsverfølgung",
+          "Schema-Modell-Seite warnt Sie jetzt, wenn Upstream-Änderungen in der Versionskontrolle verfügbar sind und prüft automatisch im Hintergrund"
+        ]
+      },
+      {
+        "version": "9.8.1",
+        "date": "3. September 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Vergleichsfilter sind jetzt für Databricks Lakebase-Projekte verfügbar und verwenden denselben Filter-Editor wie PostgreSQL für konsistente Konfiguration"
+        ]
+      },
+      {
+        "version": "9.10.2",
+        "date": "29. September 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Flyway Insights-Veröffentlichung kann jetzt direkt aus den Projekteinstellungen konfiguriert werden, was die Notwendigkeit, Konfigurationsdateien manuell zu bearbeiten, eliminiert",
+          "KI-generierte Migrationsbeschreibungen sind jetzt kürzer, maximal 50 Zeichen, was Windows-Fehler zu langem Pfad bei beschreibenden Migrationsnamen verhindert",
+          "Code-Review-Einstellungsseite enthält jetzt eine Suchleiste, was es einfach macht, spezifische Richtlinien in großen Regelsätzen zu finden und zu konfigurieren"
+        ]
+      },
+      {
+        "version": "9.8.0",
+        "date": "27. August 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Die Bereitstellung in einer nicht leeren Zieldatenbank bietet jetzt an, diese automatisch zu basieren, anstatt zu fehlschlagen, und rationalisiert damit die Einführung von Flyway in bestehenden Datenbanken",
+          "Assistierte Einrichtung wird jetzt angeboten, wenn das Schema-Modell leer ist, und hilft Teams, schneller zu beginnen"
+        ]
+      },
+      {
+        "version": "9.7.2",
+        "date": "21. August 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Review-Schublade nach manueller Bereitstellung zeigt jetzt eine dedizierte Zusammenfassung der bereitgestellten Änderungen, was weniger prominente Erfolgsmeldungen ersetzt"
+        ]
+      },
+      {
+        "version": "9.7.1",
+        "date": "19. August 2026",
+        "docs_url": "https://documentation.red-gate.com/fd/flyway-desktop-9-release-notes-329778435.html",
+        "highlights": [
+          "Provisioners enthalten jetzt Links zur Dokumentation im Verbindungsdialog, was das Erlernen von Docker-, Snapshot- und Backup-Optionen erleichtert"
         ]
       }
     ]
